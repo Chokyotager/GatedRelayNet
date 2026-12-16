@@ -1,0 +1,176 @@
+{
+  "meta": {
+    "suite": "ratio_sweep",
+    "env": {
+      "device_name": "NVIDIA GeForce RTX 4070 Ti SUPER",
+      "cuda_visible_devices": "0",
+      "cuda_device_order": "PCI_BUS_ID",
+      "total_vram_mb": 15994.9,
+      "torch_version": "2.15.0+cu132",
+      "device_index": 0,
+      "gpu_uuid": "51a4cbf1-1651-3e22-37d3-3f9773de4128",
+      "torch": "2.15.0+cu132",
+      "cuda": "13.2"
+    },
+    "cache_hash": "722adc594121a873",
+    "source_hash": "86a61ed5e9526c1f"
+  },
+  "runs": {
+    "grn_v3_2sem_6r2s": {
+      "status": "done",
+      "manifest_hash": "6bac21d55767f001",
+      "n_semantic_heads": 2,
+      "n_relay_heads": 6,
+      "train": {
+        "label": "grn_v3_2sem_6r2s",
+        "total_params": 55346416,
+        "non_emb_params": 29614832,
+        "steps_run": 1526,
+        "tokens_trained": 100007936,
+        "lr_max": 0.0006,
+        "seed": 42,
+        "compiled": true,
+        "final_train_loss": 4.2139,
+        "wall_time_s": 2716.03,
+        "steady_tok_s": 36770.8,
+        "peak_vram_mb": 9979.7
+      },
+      "val": {
+        "val_loss": 4.221286078915,
+        "val_ppl": 68.12103700686252,
+        "bigram_ind_loss": 1.9541472942318385,
+        "bigram_ind_count": 35211,
+        "eval_tokens": 262144
+      },
+      "copy_probe": {
+        "512": {
+          "loss": 3.8414828181266785,
+          "ppl": 46.59451443086582,
+          "acc": 0.3427734375,
+          "targets_per_sample": 256
+        },
+        "2048": {
+          "loss": 4.1653419733047485,
+          "ppl": 64.41470678753343,
+          "acc": 0.30828857421875,
+          "targets_per_sample": 1024
+        }
+      },
+      "extrapolation": {
+        "2048": {
+          "loss": 4.165137259289622,
+          "ppl": 64.40152154392192,
+          "state_norm": 27.597615338861942,
+          "n_seqs": 128
+        },
+        "4096": {
+          "loss": 4.155642149969935,
+          "ppl": 63.79291601701576,
+          "state_norm": 27.80693281441927,
+          "n_seqs": 64
+        },
+        "8192": {
+          "loss": 4.1508017890155315,
+          "ppl": 63.48488137799325,
+          "state_norm": 27.653564110398293,
+          "n_seqs": 32
+        },
+        "16384": {
+          "loss": 4.148092931136489,
+          "ppl": 63.313142569901096,
+          "state_norm": 27.30896757915616,
+          "n_seqs": 16
+        }
+      },
+      "wikitext103": {
+        "loss": 5.234075911343098,
+        "ppl": 187.5557081364536,
+        "eval_tokens": 131072
+      },
+      "lambada": {
+        "ppl": 16462.837122653433,
+        "word_nll": 9.70886082405923,
+        "acc": 0.01953125,
+        "n": 512
+      }
+    },
+    "grn_v3_6sem_2r6s": {
+      "status": "done",
+      "manifest_hash": "4d210a8e6a6481d2",
+      "n_semantic_heads": 6,
+      "n_relay_heads": 2,
+      "train": {
+        "label": "grn_v3_6sem_2r6s",
+        "total_params": 55330000,
+        "non_emb_params": 29598416,
+        "steps_run": 1526,
+        "tokens_trained": 100007936,
+        "lr_max": 0.0006,
+        "seed": 42,
+        "compiled": true,
+        "final_train_loss": 4.22025,
+        "wall_time_s": 2780.05,
+        "steady_tok_s": 35920.5,
+        "peak_vram_mb": 9977.4
+      },
+      "val": {
+        "val_loss": 4.222967000678182,
+        "val_ppl": 68.23563943236937,
+        "bigram_ind_loss": 2.034140770675912,
+        "bigram_ind_count": 35211,
+        "eval_tokens": 262144
+      },
+      "copy_probe": {
+        "512": {
+          "loss": 3.903022050857544,
+          "ppl": 49.55197163776621,
+          "acc": 0.332763671875,
+          "targets_per_sample": 256
+        },
+        "2048": {
+          "loss": 4.181230545043945,
+          "ppl": 65.44633835086265,
+          "acc": 0.30731201171875,
+          "targets_per_sample": 1024
+        }
+      },
+      "extrapolation": {
+        "2048": {
+          "loss": 4.1710763592273,
+          "ppl": 64.78514668289871,
+          "state_norm": 12.335028514266014,
+          "n_seqs": 128
+        },
+        "4096": {
+          "loss": 4.162715598940849,
+          "ppl": 64.24575161984794,
+          "state_norm": 12.327151972800493,
+          "n_seqs": 64
+        },
+        "8192": {
+          "loss": 4.158539595082402,
+          "ppl": 63.97802052531679,
+          "state_norm": 12.316533863544464,
+          "n_seqs": 32
+        },
+        "16384": {
+          "loss": 4.155983202159405,
+          "ppl": 63.81467644120523,
+          "state_norm": 12.113880306482315,
+          "n_seqs": 16
+        }
+      },
+      "wikitext103": {
+        "loss": 5.233644761145115,
+        "ppl": 187.47486088566427,
+        "eval_tokens": 131072
+      },
+      "lambada": {
+        "ppl": 17477.514704831,
+        "word_nll": 9.76867045974359,
+        "acc": 0.013671875,
+        "n": 512
+      }
+    }
+  }
+}

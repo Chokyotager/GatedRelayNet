@@ -1,0 +1,488 @@
+{
+  "meta": {
+    "suite": "lr_sensitivity",
+    "env": {
+      "device_name": "NVIDIA GeForce RTX 4070 Ti SUPER",
+      "cuda_visible_devices": "0",
+      "cuda_device_order": "PCI_BUS_ID",
+      "total_vram_mb": 15994.9,
+      "torch_version": "2.15.0+cu132",
+      "device_index": 0,
+      "gpu_uuid": "51a4cbf1-1651-3e22-37d3-3f9773de4128",
+      "torch": "2.15.0+cu132",
+      "cuda": "13.2"
+    },
+    "cache_hash": "722adc594121a873",
+    "source_hash": "86a61ed5e9526c1f"
+  },
+  "runs": {
+    "grn_v3__lr3e-04": {
+      "status": "done",
+      "manifest_hash": "87f836c005ca9f5d",
+      "model": "grn_v3",
+      "lr_max": 0.0003,
+      "train": {
+        "label": "grn_v3__lr3e-04",
+        "total_params": 31356030,
+        "non_emb_params": 12057342,
+        "steps_run": 763,
+        "tokens_trained": 50003968,
+        "lr_max": 0.0003,
+        "seed": 42,
+        "compiled": true,
+        "final_train_loss": 5.38189,
+        "wall_time_s": 917.13,
+        "steady_tok_s": 54446.6,
+        "peak_vram_mb": 8016.1
+      },
+      "val": {
+        "val_loss": 5.358665112406015,
+        "val_ppl": 212.44117200323288,
+        "bigram_ind_loss": 3.70037342140978,
+        "bigram_ind_count": 35211,
+        "eval_tokens": 262144
+      },
+      "extrapolation": {
+        "512": {
+          "loss": 5.358665145933628,
+          "ppl": 212.44117912587834,
+          "state_norm": 12.815124388784172,
+          "n_seqs": 512
+        },
+        "16384": {
+          "loss": 5.324120908975601,
+          "ppl": 205.22786716540557,
+          "state_norm": 13.646949301163357,
+          "n_seqs": 16
+        }
+      },
+      "wikitext103": {
+        "loss": 6.664762079715729,
+        "ppl": 784.2768474113215,
+        "eval_tokens": 131072
+      },
+      "lambada": {
+        "ppl": 276659.2572877994,
+        "word_nll": 12.530541909858584,
+        "acc": 0.0,
+        "n": 512
+      }
+    },
+    "grn_v3__lr6e-04": {
+      "status": "done",
+      "manifest_hash": "2a0225a78e7a08bb",
+      "model": "grn_v3",
+      "lr_max": 0.0006,
+      "train": {
+        "label": "grn_v3__lr6e-04",
+        "total_params": 31356030,
+        "non_emb_params": 12057342,
+        "steps_run": 763,
+        "tokens_trained": 50003968,
+        "lr_max": 0.0006,
+        "seed": 42,
+        "compiled": true,
+        "final_train_loss": 4.98176,
+        "wall_time_s": 876.56,
+        "steady_tok_s": 56946.6,
+        "peak_vram_mb": 8016.1
+      },
+      "val": {
+        "val_loss": 4.937480505555868,
+        "val_ppl": 139.4185424408966,
+        "bigram_ind_loss": 3.0607401139930306,
+        "bigram_ind_count": 35211,
+        "eval_tokens": 262144
+      },
+      "extrapolation": {
+        "512": {
+          "loss": 4.937480501830578,
+          "ppl": 139.41854192152206,
+          "state_norm": 11.035682544112207,
+          "n_seqs": 512
+        },
+        "16384": {
+          "loss": 4.890161227434874,
+          "ppl": 132.9750115430938,
+          "state_norm": 11.315144002437593,
+          "n_seqs": 16
+        }
+      },
+      "wikitext103": {
+        "loss": 6.1371684074401855,
+        "ppl": 462.7414188373541,
+        "eval_tokens": 131072
+      },
+      "lambada": {
+        "ppl": 116371.40312155185,
+        "word_nll": 11.664542106445879,
+        "acc": 0.0,
+        "n": 512
+      }
+    },
+    "grn_v3__lr1e-03": {
+      "status": "done",
+      "manifest_hash": "ca36b69c3eb9cd4f",
+      "model": "grn_v3",
+      "lr_max": 0.0012,
+      "train": {
+        "label": "grn_v3__lr1e-03",
+        "total_params": 31356030,
+        "non_emb_params": 12057342,
+        "steps_run": 763,
+        "tokens_trained": 50003968,
+        "lr_max": 0.0012,
+        "seed": 42,
+        "compiled": true,
+        "final_train_loss": 4.71309,
+        "wall_time_s": 867.08,
+        "steady_tok_s": 57589.5,
+        "peak_vram_mb": 8016.1
+      },
+      "val": {
+        "val_loss": 4.6591904535889626,
+        "val_ppl": 105.55059945125073,
+        "bigram_ind_loss": 2.5939051992752176,
+        "bigram_ind_count": 35211,
+        "eval_tokens": 262144
+      },
+      "extrapolation": {
+        "512": {
+          "loss": 4.659190449863672,
+          "ppl": 105.55059905804411,
+          "state_norm": 11.395174890756605,
+          "n_seqs": 512
+        },
+        "16384": {
+          "loss": 4.600484296679497,
+          "ppl": 99.53250723423335,
+          "state_norm": 11.999332348505655,
+          "n_seqs": 16
+        }
+      },
+      "wikitext103": {
+        "loss": 5.792961850762367,
+        "ppl": 327.9830239393814,
+        "eval_tokens": 131072
+      },
+      "lambada": {
+        "ppl": 46842.231321197934,
+        "word_nll": 10.754540453664958,
+        "acc": 0.005859375,
+        "n": 512
+      }
+    },
+    "gdn2__lr3e-04": {
+      "status": "done",
+      "manifest_hash": "0688f147a19c6664",
+      "model": "gdn2",
+      "lr_max": 0.0003,
+      "train": {
+        "label": "gdn2__lr3e-04",
+        "total_params": 31284480,
+        "non_emb_params": 11985792,
+        "steps_run": 763,
+        "tokens_trained": 50003968,
+        "lr_max": 0.0003,
+        "seed": 42,
+        "compiled": true,
+        "final_train_loss": 5.48414,
+        "wall_time_s": 1846.58,
+        "steady_tok_s": 27000.5,
+        "peak_vram_mb": 6120.3
+      },
+      "val": {
+        "val_loss": 5.461474999785423,
+        "val_ppl": 235.44444888335948,
+        "bigram_ind_loss": 4.208567336100524,
+        "bigram_ind_count": 35211,
+        "eval_tokens": 262144
+      },
+      "extrapolation": {
+        "512": {
+          "loss": 5.461477350443602,
+          "ppl": 235.4450023334293,
+          "state_norm": 14.274904300769169,
+          "n_seqs": 512
+        },
+        "16384": {
+          "loss": 5.444187466055155,
+          "ppl": 231.40917549170575,
+          "state_norm": 14.387339542309444,
+          "n_seqs": 16
+        }
+      },
+      "wikitext103": {
+        "loss": 6.960989370942116,
+        "ppl": 1054.6765075147653,
+        "eval_tokens": 131072
+      },
+      "lambada": {
+        "ppl": 493951.59315468353,
+        "word_nll": 13.11019280180335,
+        "acc": 0.0,
+        "n": 512
+      }
+    },
+    "gdn2__lr6e-04": {
+      "status": "done",
+      "manifest_hash": "4cd6b0fe977ada53",
+      "model": "gdn2",
+      "lr_max": 0.0006,
+      "train": {
+        "label": "gdn2__lr6e-04",
+        "total_params": 31284480,
+        "non_emb_params": 11985792,
+        "steps_run": 763,
+        "tokens_trained": 50003968,
+        "lr_max": 0.0006,
+        "seed": 42,
+        "compiled": true,
+        "final_train_loss": 5.10373,
+        "wall_time_s": 1885.9,
+        "steady_tok_s": 26488.5,
+        "peak_vram_mb": 6120.4
+      },
+      "val": {
+        "val_loss": 5.0572567246854305,
+        "val_ppl": 157.15879458666393,
+        "bigram_ind_loss": 3.7614544931332494,
+        "bigram_ind_count": 35211,
+        "eval_tokens": 262144
+      },
+      "extrapolation": {
+        "512": {
+          "loss": 5.057246774435043,
+          "ppl": 157.15723082508717,
+          "state_norm": 13.484965803722538,
+          "n_seqs": 512
+        },
+        "16384": {
+          "loss": 5.036286808550358,
+          "ppl": 153.89750187015542,
+          "state_norm": 13.564936757087708,
+          "n_seqs": 16
+        }
+      },
+      "wikitext103": {
+        "loss": 6.584726087749004,
+        "ppl": 723.9527209868068,
+        "eval_tokens": 131072
+      },
+      "lambada": {
+        "ppl": 280158.36694154167,
+        "word_nll": 12.543110318481922,
+        "acc": 0.0,
+        "n": 512
+      }
+    },
+    "gdn2__lr1e-03": {
+      "status": "done",
+      "manifest_hash": "3988976452fc6cdf",
+      "model": "gdn2",
+      "lr_max": 0.0012,
+      "train": {
+        "label": "gdn2__lr1e-03",
+        "total_params": 31284480,
+        "non_emb_params": 11985792,
+        "steps_run": 763,
+        "tokens_trained": 50003968,
+        "lr_max": 0.0012,
+        "seed": 42,
+        "compiled": true,
+        "final_train_loss": 4.83758,
+        "wall_time_s": 1904.76,
+        "steady_tok_s": 26226.0,
+        "peak_vram_mb": 6120.4
+      },
+      "val": {
+        "val_loss": 4.783529806882143,
+        "val_ppl": 119.52550826560204,
+        "bigram_ind_loss": 3.4237105988260392,
+        "bigram_ind_count": 35211,
+        "eval_tokens": 262144
+      },
+      "extrapolation": {
+        "512": {
+          "loss": 4.78354199975729,
+          "ppl": 119.52696563408593,
+          "state_norm": 15.100562234719595,
+          "n_seqs": 512
+        },
+        "16384": {
+          "loss": 4.755409121513367,
+          "ppl": 116.21118793706599,
+          "state_norm": 15.260029256343842,
+          "n_seqs": 16
+        }
+      },
+      "wikitext103": {
+        "loss": 6.330226093530655,
+        "ppl": 561.2834820723074,
+        "eval_tokens": 131072
+      },
+      "lambada": {
+        "ppl": 174711.01683965334,
+        "word_nll": 12.07088855560869,
+        "acc": 0.0,
+        "n": 512
+      }
+    },
+    "transformer__lr3e-04": {
+      "status": "done",
+      "manifest_hash": "8482e63b57385393",
+      "model": "transformer",
+      "lr_max": 0.0003,
+      "train": {
+        "label": "transformer__lr3e-04",
+        "total_params": 31358208,
+        "non_emb_params": 12059520,
+        "steps_run": 763,
+        "tokens_trained": 50003968,
+        "lr_max": 0.0003,
+        "seed": 42,
+        "compiled": true,
+        "final_train_loss": 5.39474,
+        "wall_time_s": 598.52,
+        "steady_tok_s": 83319.5,
+        "peak_vram_mb": 6864.7
+      },
+      "val": {
+        "val_loss": 5.363993376493454,
+        "val_ppl": 213.5761356786359,
+        "bigram_ind_loss": 4.0997139933243965,
+        "bigram_ind_count": 35211,
+        "eval_tokens": 262144
+      },
+      "extrapolation": {
+        "512": {
+          "loss": 5.363993350416422,
+          "ppl": 213.5761301092042,
+          "state_norm": null,
+          "n_seqs": 512
+        },
+        "16384": {
+          "loss": 6.022226605564356,
+          "ppl": 412.4960399322271,
+          "state_norm": null,
+          "n_seqs": 16
+        }
+      },
+      "wikitext103": {
+        "loss": 6.860248491168022,
+        "ppl": 953.6040002239652,
+        "eval_tokens": 131072
+      },
+      "lambada": {
+        "ppl": 411755.4229629615,
+        "word_nll": 12.928184818476439,
+        "acc": 0.0,
+        "n": 512
+      }
+    },
+    "transformer__lr6e-04": {
+      "status": "done",
+      "manifest_hash": "1c789e4b7db34bdd",
+      "model": "transformer",
+      "lr_max": 0.0006,
+      "train": {
+        "label": "transformer__lr6e-04",
+        "total_params": 31358208,
+        "non_emb_params": 12059520,
+        "steps_run": 763,
+        "tokens_trained": 50003968,
+        "lr_max": 0.0006,
+        "seed": 42,
+        "compiled": true,
+        "final_train_loss": 5.049,
+        "wall_time_s": 606.52,
+        "steady_tok_s": 82379.3,
+        "peak_vram_mb": 6868.5
+      },
+      "val": {
+        "val_loss": 4.999032448977232,
+        "val_ppl": 148.26963124515433,
+        "bigram_ind_loss": 3.641676080131764,
+        "bigram_ind_count": 35211,
+        "eval_tokens": 262144
+      },
+      "extrapolation": {
+        "512": {
+          "loss": 4.9990324676036835,
+          "ppl": 148.26963400689144,
+          "state_norm": null,
+          "n_seqs": 512
+        },
+        "16384": {
+          "loss": 5.95876295492053,
+          "ppl": 387.13092949470047,
+          "state_norm": null,
+          "n_seqs": 16
+        }
+      },
+      "wikitext103": {
+        "loss": 6.52682338654995,
+        "ppl": 683.2244207888895,
+        "eval_tokens": 131072
+      },
+      "lambada": {
+        "ppl": 220524.760617483,
+        "word_nll": 12.303765260614455,
+        "acc": 0.001953125,
+        "n": 512
+      }
+    },
+    "transformer__lr1e-03": {
+      "status": "done",
+      "manifest_hash": "fa0d95af015af3bd",
+      "model": "transformer",
+      "lr_max": 0.0012,
+      "train": {
+        "label": "transformer__lr1e-03",
+        "total_params": 31358208,
+        "non_emb_params": 12059520,
+        "steps_run": 763,
+        "tokens_trained": 50003968,
+        "lr_max": 0.0012,
+        "seed": 42,
+        "compiled": true,
+        "final_train_loss": 4.85456,
+        "wall_time_s": 608.9,
+        "steady_tok_s": 81974.5,
+        "peak_vram_mb": 6868.5
+      },
+      "val": {
+        "val_loss": 4.7963755168020725,
+        "val_ppl": 121.07080222245682,
+        "bigram_ind_loss": 3.276619067807845,
+        "bigram_ind_count": 35211,
+        "eval_tokens": 262144
+      },
+      "extrapolation": {
+        "512": {
+          "loss": 4.796375513076782,
+          "ppl": 121.07080177143294,
+          "state_norm": null,
+          "n_seqs": 512
+        },
+        "16384": {
+          "loss": 6.034370388835669,
+          "ppl": 417.53584163581905,
+          "state_norm": null,
+          "n_seqs": 16
+        }
+      },
+      "wikitext103": {
+        "loss": 6.274472132325172,
+        "ppl": 530.8460912944888,
+        "eval_tokens": 131072
+      },
+      "lambada": {
+        "ppl": 118284.06295740532,
+        "word_nll": 11.680844323709607,
+        "acc": 0.005859375,
+        "n": 512
+      }
+    }
+  }
+}

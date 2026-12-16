@@ -1,0 +1,233 @@
+{
+  "resume_state": {},
+  "meta": {
+    "suite": "gdn2_official_scaling1b",
+    "nvlabs_provenance": {
+      "repo_url": "https://github.com/NVlabs/GatedDeltaNet-2",
+      "commit": "de8476de0fecae08fc16f0bf3154900244c61c73",
+      "gdn2_py_sha256": "5d93765adcb4e9bf755e7d4160a01d4e2ee8438ec55759d17903223dd18b0324",
+      "chunk_gdn2_py_sha256": "da5ea0f1e2f34b24d667dce5445ab9abc5c212e6ec9dc1f31e0873bdca44e37c",
+      "fused_recurrent_gdn2_py_sha256": "3f3fc7ccb58ca8d5aeb6afcf47f5729ddb43dbd387014e3f19cd359ade54c6a5"
+    },
+    "fla_version": "0.6.1",
+    "triton_version": "3.5.0",
+    "torch_version": "2.9.0+cu128",
+    "cuda_version": "12.8",
+    "source_hash": "8310bbd643699ce7"
+  },
+  "runs": {
+    "gdn2_official_1b_seed42": {
+      "status": "done",
+      "manifest_hash": "6c9d2501bef14217",
+      "config": {
+        "suite": "gdn2_official_scaling1b",
+        "model": "gdn2_official",
+        "run_key": "gdn2_official_1b_seed42",
+        "seed": 42,
+        "d_model": 768,
+        "n_heads": 12,
+        "n_layers": 12,
+        "head_dim": 64,
+        "expand_v": 1.0,
+        "allow_neg_eigval": false,
+        "use_short_conv": true,
+        "conv_size": 4,
+        "conv_bias": false,
+        "norm_eps": 1e-05,
+        "beta_guard": true,
+        "seq_len": 1024,
+        "total_tokens": 1000013824,
+        "batch_tokens": 65536,
+        "micro_bs": 4,
+        "grad_checkpointing": false,
+        "lr_max": 0.0006,
+        "weight_decay": 0.1,
+        "betas": [
+          0.9,
+          0.95
+        ],
+        "grad_clip": 1.0,
+        "warmup_frac": 0.05,
+        "min_lr_ratio": 0.1,
+        "compile": true,
+        "train_cache_digest": "e28be92abe2ed92c1cada6ed657909acf16f77e023e451870c4d387e21b2e485",
+        "eval_cache_hash": "722adc594121a873",
+        "nvlabs_commit": "de8476de0fecae08fc16f0bf3154900244c61c73",
+        "gdn2_py_sha256": "5d93765adcb4e9bf755e7d4160a01d4e2ee8438ec55759d17903223dd18b0324",
+        "chunk_gdn2_py_sha256": "da5ea0f1e2f34b24d667dce5445ab9abc5c212e6ec9dc1f31e0873bdca44e37c",
+        "source_hash": "8310bbd643699ce7",
+        "gpu": "NVIDIA GeForce RTX 4080 SUPER",
+        "uuid": "e47f3c10-0752-83ba-4c95-ba8b5f4fd650",
+        "torch": "2.9.0+cu128",
+        "triton": "3.5.0",
+        "cuda": "12.8",
+        "fla": "0.6.1"
+      },
+      "env": {
+        "device_name": "NVIDIA GeForce RTX 4080 SUPER",
+        "cuda_visible_devices": "1",
+        "cuda_device_order": "PCI_BUS_ID",
+        "total_vram_mb": 15995.2,
+        "torch_version": "2.9.0+cu128",
+        "device_index": 0,
+        "gpu_uuid": "e47f3c10-0752-83ba-4c95-ba8b5f4fd650",
+        "torch": "2.9.0+cu128",
+        "cuda": "12.8"
+      },
+      "checkpoint": "results/checkpoints_gdn2_official/scaling1b_gdn2_official_seed42.pt",
+      "checkpoint_sha256": "e7740167c7e6675361100e25450092877e204cbd8d6736624a676882ed0dd1af",
+      "train": {
+        "model": "gdn2_official",
+        "seed": 42,
+        "d_ff": 1536,
+        "grad_checkpointing": false,
+        "total_params": 126040464,
+        "non_emb_params": 87443088,
+        "steps_run": 15259,
+        "tokens_trained": 1000013824,
+        "compiled": true,
+        "final_train_loss": 3.31909,
+        "wall_time_s": 25650.72,
+        "steady_tok_s": 38986.0,
+        "peak_vram_mb": 7043.7,
+        "trajectory": [
+          {
+            "step": 4578,
+            "tokens": 300023808,
+            "val_loss": 3.654762612655759,
+            "val_ppl": 38.658343024439866,
+            "bigram_ind_loss": 1.5936779605318163,
+            "lambada_ppl": 1110.1548587574175,
+            "lambada_acc": 0.107421875
+          },
+          {
+            "step": 7630,
+            "tokens": 500039680,
+            "val_loss": 3.488276533782482,
+            "val_ppl": 32.72949089762672,
+            "bigram_ind_loss": 1.4664940562928899,
+            "lambada_ppl": 572.4883313139444,
+            "lambada_acc": 0.138671875
+          },
+          {
+            "step": 11444,
+            "tokens": 749993984,
+            "val_loss": 3.350458709523082,
+            "val_ppl": 28.515811118275277,
+            "bigram_ind_loss": 1.374904489159994,
+            "lambada_ppl": 365.82201992140966,
+            "lambada_acc": 0.146484375
+          },
+          {
+            "step": 15259,
+            "tokens": 1000013824,
+            "val_loss": 3.2891539577394724,
+            "val_ppl": 26.82016306303661,
+            "bigram_ind_loss": 1.3318996964944616,
+            "lambada_ppl": 299.91951225134005,
+            "lambada_acc": 0.146484375
+          }
+        ]
+      },
+      "eval_time_s": 35.34,
+      "val": {
+        "val_loss": 3.2891539577394724,
+        "val_ppl": 26.82016306303661,
+        "bigram_ind_loss": 1.3318996964944616,
+        "bigram_ind_count": 43917,
+        "eval_tokens": 262144
+      },
+      "copy_probe": {
+        "512": {
+          "loss": 2.821217954158783,
+          "ppl": 16.79729655573429,
+          "acc": 0.44482421875,
+          "targets_per_sample": 256
+        },
+        "1024": {
+          "loss": 3.127204179763794,
+          "ppl": 22.810117322795335,
+          "acc": 0.40673828125,
+          "targets_per_sample": 512
+        },
+        "2048": {
+          "loss": 3.2603131234645844,
+          "ppl": 26.057695141002945,
+          "acc": 0.3907470703125,
+          "targets_per_sample": 1024
+        }
+      },
+      "extrapolation": {
+        "1024": {
+          "loss": 3.2891539558768272,
+          "ppl": 26.820163013080165,
+          "state_norm": 13.445184094210466,
+          "n_seqs": 256
+        },
+        "2048": {
+          "loss": 3.2609430830925703,
+          "ppl": 26.07411560851291,
+          "state_norm": 13.498905800282957,
+          "n_seqs": 128
+        },
+        "4096": {
+          "loss": 3.2479737624526024,
+          "ppl": 25.73813546926002,
+          "state_norm": 13.498414414624374,
+          "n_seqs": 64
+        },
+        "8192": {
+          "loss": 3.2414112892001867,
+          "ppl": 25.569782653292364,
+          "state_norm": 13.515828932325045,
+          "n_seqs": 32
+        },
+        "16384": {
+          "loss": 3.2372013684362173,
+          "ppl": 25.462362168888898,
+          "state_norm": 13.301062047481537,
+          "n_seqs": 16
+        },
+        "32768": {
+          "loss": 3.235832979902625,
+          "ppl": 25.42754359256223,
+          "state_norm": 13.519802898168564,
+          "n_seqs": 8
+        }
+      },
+      "wikitext103": {
+        "loss": 4.009876158088446,
+        "ppl": 55.14004149246833,
+        "eval_tokens": 131072
+      },
+      "lambada": {
+        "ppl": 299.91951225134005,
+        "word_nll": 5.703514146163798,
+        "acc": 0.146484375,
+        "n": 512
+      },
+      "zeroshot": {
+        "piqa": {
+          "acc": 0.6082698585418934,
+          "acc_norm": 0.6218715995647442,
+          "n": 1838
+        },
+        "hellaswag": {
+          "acc": 0.326,
+          "acc_norm": 0.32,
+          "n": 500
+        },
+        "winogrande": {
+          "acc": 0.5122336227308603,
+          "acc_norm": 0.5122336227308603,
+          "n": 1267
+        },
+        "arc_easy": {
+          "acc": 0.49158249158249157,
+          "acc_norm": 0.42045454545454547,
+          "n": 2376
+        }
+      }
+    }
+  }
+}

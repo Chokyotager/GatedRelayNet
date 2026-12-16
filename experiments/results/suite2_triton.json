@@ -1,0 +1,287 @@
+{
+  "gpu": "NVIDIA GeForce RTX 4080 SUPER",
+  "torch": "2.15.0+cu132",
+  "triton": "3.9.0",
+  "train": {
+    "Transformer (SDPA)": {
+      "512": {
+        "oom": false,
+        "tok_s": 40306.4,
+        "vram_mb": 3544.7,
+        "bs": 32,
+        "tokens_per_iter": 16384
+      },
+      "2048": {
+        "oom": false,
+        "tok_s": 38115.0,
+        "vram_mb": 3546.2,
+        "bs": 8,
+        "tokens_per_iter": 16384
+      },
+      "8192": {
+        "oom": false,
+        "tok_s": 31038.0,
+        "vram_mb": 3546.2,
+        "bs": 2,
+        "tokens_per_iter": 16384
+      },
+      "16384": {
+        "oom": false,
+        "tok_s": 25272.0,
+        "vram_mb": 3546.2,
+        "bs": 1,
+        "tokens_per_iter": 16384
+      },
+      "32768": {
+        "oom": false,
+        "tok_s": 18067.7,
+        "vram_mb": 4486.3,
+        "bs": 1,
+        "tokens_per_iter": 32768
+      },
+      "65536": {
+        "oom": false,
+        "tok_s": 11576.2,
+        "vram_mb": 7351.0,
+        "bs": 1,
+        "tokens_per_iter": 65536
+      }
+    },
+    "GRN-v3 (Eager)": {
+      "512": {
+        "oom": false,
+        "tok_s": 13357.5,
+        "vram_mb": 4805.8,
+        "bs": 32,
+        "tokens_per_iter": 16384
+      },
+      "2048": {
+        "oom": false,
+        "tok_s": 11168.2,
+        "vram_mb": 4811.7,
+        "bs": 8,
+        "tokens_per_iter": 16384
+      },
+      "8192": {
+        "oom": false,
+        "tok_s": 6204.5,
+        "vram_mb": 4804.3,
+        "bs": 2,
+        "tokens_per_iter": 16384
+      },
+      "16384": {
+        "oom": false,
+        "tok_s": 3737.6,
+        "vram_mb": 4805.4,
+        "bs": 1,
+        "tokens_per_iter": 16384
+      },
+      "32768": {
+        "oom": false,
+        "tok_s": 2131.4,
+        "vram_mb": 7997.6,
+        "bs": 1,
+        "tokens_per_iter": 32768
+      },
+      "65536": {
+        "oom": true
+      }
+    },
+    "GRN-v3 (Triton TF32)": {
+      "512": {
+        "oom": false,
+        "tok_s": 16939.0,
+        "vram_mb": 4092.0,
+        "bs": 32,
+        "tokens_per_iter": 16384
+      },
+      "2048": {
+        "oom": false,
+        "tok_s": 17069.5,
+        "vram_mb": 4085.9,
+        "bs": 8,
+        "tokens_per_iter": 16384
+      },
+      "8192": {
+        "oom": false,
+        "tok_s": 16848.0,
+        "vram_mb": 4083.5,
+        "bs": 2,
+        "tokens_per_iter": 16384
+      },
+      "16384": {
+        "oom": false,
+        "tok_s": 16375.4,
+        "vram_mb": 4083.3,
+        "bs": 1,
+        "tokens_per_iter": 16384
+      },
+      "32768": {
+        "oom": false,
+        "tok_s": 15924.9,
+        "vram_mb": 6555.5,
+        "bs": 1,
+        "tokens_per_iter": 32768
+      },
+      "65536": {
+        "oom": true
+      }
+    },
+    "GRN-v3 (Triton BF16)": {
+      "512": {
+        "oom": false,
+        "tok_s": 16490.9,
+        "vram_mb": 4092.0,
+        "bs": 32,
+        "tokens_per_iter": 16384
+      },
+      "2048": {
+        "oom": false,
+        "tok_s": 16623.9,
+        "vram_mb": 4085.9,
+        "bs": 8,
+        "tokens_per_iter": 16384
+      },
+      "8192": {
+        "oom": false,
+        "tok_s": 16503.5,
+        "vram_mb": 4083.5,
+        "bs": 2,
+        "tokens_per_iter": 16384
+      },
+      "16384": {
+        "oom": false,
+        "tok_s": 16121.1,
+        "vram_mb": 4083.3,
+        "bs": 1,
+        "tokens_per_iter": 16384
+      },
+      "32768": {
+        "oom": false,
+        "tok_s": 15710.1,
+        "vram_mb": 6555.5,
+        "bs": 1,
+        "tokens_per_iter": 32768
+      },
+      "65536": {
+        "oom": true
+      }
+    }
+  },
+  "decode_b1": {
+    "Transformer (SDPA)": {
+      "1024": {
+        "oom": false,
+        "ms_per_tok": 7.444,
+        "tok_s": 134.3,
+        "state_mb": 40.08,
+        "prefill_ms": 10.5
+      },
+      "8192": {
+        "oom": false,
+        "ms_per_tok": 7.423,
+        "tok_s": 134.7,
+        "state_mb": 292.08,
+        "prefill_ms": 62.8
+      },
+      "32768": {
+        "oom": false,
+        "ms_per_tok": 7.475,
+        "tok_s": 133.8,
+        "state_mb": 1156.08,
+        "prefill_ms": 587.2
+      }
+    },
+    "GRN-v3 (Eager)": {
+      "1024": {
+        "oom": false,
+        "ms_per_tok": 16.82,
+        "tok_s": 59.5,
+        "state_mb": 2.58,
+        "prefill_ms": 56.1
+      },
+      "8192": {
+        "oom": false,
+        "ms_per_tok": 16.681,
+        "tok_s": 59.9,
+        "state_mb": 2.58,
+        "prefill_ms": 334.3
+      },
+      "32768": {
+        "oom": false,
+        "ms_per_tok": 16.896,
+        "tok_s": 59.2,
+        "state_mb": 2.58,
+        "prefill_ms": 1297.9
+      }
+    },
+    "GRN-v3 (Triton)": {
+      "1024": {
+        "oom": false,
+        "ms_per_tok": 14.903,
+        "tok_s": 67.1,
+        "state_mb": 2.58,
+        "prefill_ms": 23.4
+      },
+      "8192": {
+        "oom": false,
+        "ms_per_tok": 14.767,
+        "tok_s": 67.7,
+        "state_mb": 2.58,
+        "prefill_ms": 81.2
+      },
+      "32768": {
+        "oom": false,
+        "ms_per_tok": 14.743,
+        "tok_s": 67.8,
+        "state_mb": 2.58,
+        "prefill_ms": 304.9
+      }
+    }
+  },
+  "decode_batched": {
+    "Transformer (SDPA)": {
+      "B16_t8192": {
+        "oom": false,
+        "ms_per_step": 10.844,
+        "agg_tok_s": 1475.4,
+        "state_mb": 4653.0
+      },
+      "B16_t32768": {
+        "oom": true
+      },
+      "B64_t8192": {
+        "oom": true
+      },
+      "B64_t32768": {
+        "oom": true
+      }
+    },
+    "GRN-v3 (Triton)": {
+      "B16_t8192": {
+        "oom": false,
+        "ms_per_step": 15.199,
+        "agg_tok_s": 1052.7,
+        "state_mb": 41.34
+      },
+      "B16_t32768": {
+        "oom": false,
+        "ms_per_step": 15.224,
+        "agg_tok_s": 1051.0,
+        "state_mb": 41.34
+      },
+      "B64_t8192": {
+        "oom": false,
+        "ms_per_step": 15.195,
+        "agg_tok_s": 4212.0,
+        "state_mb": 165.38
+      },
+      "B64_t32768": {
+        "oom": false,
+        "ms_per_step": 15.417,
+        "agg_tok_s": 4151.3,
+        "state_mb": 165.38
+      }
+    }
+  }
+}

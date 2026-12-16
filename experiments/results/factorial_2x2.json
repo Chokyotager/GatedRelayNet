@@ -1,0 +1,242 @@
+{
+  "meta": {
+    "suite": "factorial_2x2",
+    "source_hash": "9020f137c9db9efa"
+  },
+  "runs": {
+    "factorial_b_duallag_qonly": {
+      "status": "done",
+      "manifest_hash": "78fe66a877136f5c",
+      "config": {
+        "suite": "factorial_2x2",
+        "variant": "factorial_b_duallag_qonly",
+        "write_mode": "dual_lag",
+        "read_mode": "query_only",
+        "d_model": 512,
+        "n_heads": 8,
+        "n_layers": 8,
+        "seq_len": 512,
+        "total_tokens": 100007936,
+        "batch_tokens": 65536,
+        "micro_bs": 16,
+        "lr_max": 0.0006,
+        "seed": 42,
+        "pair_init": true,
+        "compile": true,
+        "cache_hash": "722adc594121a873",
+        "source_hash": "9020f137c9db9efa",
+        "baseline_ad_manifests": {
+          "grn_v3_all_semantic": "c4131685c67dc441",
+          "grn_v3": "3b96653689a60b37"
+        },
+        "gpu": "NVIDIA GeForce RTX 4070 Ti SUPER",
+        "uuid": "51a4cbf1-1651-3e22-37d3-3f9773de4128",
+        "torch": "2.15.0+cu132",
+        "cuda": "13.2"
+      },
+      "env": {
+        "device_name": "NVIDIA GeForce RTX 4070 Ti SUPER",
+        "cuda_visible_devices": "0",
+        "cuda_device_order": "PCI_BUS_ID",
+        "total_vram_mb": 15994.9,
+        "torch_version": "2.15.0+cu132",
+        "device_index": 0,
+        "gpu_uuid": "51a4cbf1-1651-3e22-37d3-3f9773de4128",
+        "torch": "2.15.0+cu132",
+        "cuda": "13.2"
+      },
+      "train": {
+        "variant": "factorial_b_duallag_qonly",
+        "write_mode": "dual_lag",
+        "read_mode": "query_only",
+        "d_ff": 1472,
+        "total_params": 55321792,
+        "non_emb_params": 29590208,
+        "steps_run": 1526,
+        "tokens_trained": 100007936,
+        "pair_init": true,
+        "compiled": true,
+        "final_train_loss": 4.23079,
+        "wall_time_s": 2662.83,
+        "steady_tok_s": 37502.5,
+        "peak_vram_mb": 9128.1
+      },
+      "eval_time_s": 20.81,
+      "val": {
+        "val_loss": 4.235048418864608,
+        "val_ppl": 69.06502270254529,
+        "bigram_ind_loss": 2.0962629926827288,
+        "bigram_ind_count": 35211,
+        "eval_tokens": 262144
+      },
+      "copy_probe": {
+        "512": {
+          "loss": 3.9361128211021423,
+          "ppl": 51.21911596737077,
+          "acc": 0.329345703125,
+          "targets_per_sample": 256
+        },
+        "2048": {
+          "loss": 4.174688458442688,
+          "ppl": 65.0195802040769,
+          "acc": 0.304931640625,
+          "targets_per_sample": 1024
+        }
+      },
+      "extrapolation": {
+        "2048": {
+          "loss": 4.184534361585975,
+          "ppl": 65.66291861985773,
+          "state_norm": 19.451030913740396,
+          "n_seqs": 128
+        },
+        "4096": {
+          "loss": 4.175663588568568,
+          "ppl": 65.08301367842543,
+          "state_norm": 19.452617179602385,
+          "n_seqs": 64
+        },
+        "8192": {
+          "loss": 4.171585286036134,
+          "ppl": 64.8181259721703,
+          "state_norm": 19.384895481169224,
+          "n_seqs": 32
+        },
+        "16384": {
+          "loss": 4.169071821495891,
+          "ppl": 64.6554124839276,
+          "state_norm": 19.294350668787956,
+          "n_seqs": 16
+        }
+      },
+      "wikitext103": {
+        "loss": 5.309169888496399,
+        "ppl": 202.1823248347835,
+        "eval_tokens": 131072
+      },
+      "lambada": {
+        "ppl": 18015.659349816502,
+        "word_nll": 9.798996622557752,
+        "acc": 0.009765625,
+        "n": 512
+      }
+    },
+    "factorial_c_lag0_halfblend": {
+      "status": "done",
+      "manifest_hash": "26bb960b2b0cdeec",
+      "config": {
+        "suite": "factorial_2x2",
+        "variant": "factorial_c_lag0_halfblend",
+        "write_mode": "lag0",
+        "read_mode": "half_blended",
+        "d_model": 512,
+        "n_heads": 8,
+        "n_layers": 8,
+        "seq_len": 512,
+        "total_tokens": 100007936,
+        "batch_tokens": 65536,
+        "micro_bs": 16,
+        "lr_max": 0.0006,
+        "seed": 42,
+        "pair_init": true,
+        "compile": true,
+        "cache_hash": "722adc594121a873",
+        "source_hash": "9020f137c9db9efa",
+        "baseline_ad_manifests": {
+          "grn_v3_all_semantic": "c4131685c67dc441",
+          "grn_v3": "3b96653689a60b37"
+        },
+        "gpu": "NVIDIA GeForce RTX 4070 Ti SUPER",
+        "uuid": "51a4cbf1-1651-3e22-37d3-3f9773de4128",
+        "torch": "2.15.0+cu132",
+        "cuda": "13.2"
+      },
+      "env": {
+        "device_name": "NVIDIA GeForce RTX 4070 Ti SUPER",
+        "cuda_visible_devices": "0",
+        "cuda_device_order": "PCI_BUS_ID",
+        "total_vram_mb": 15994.9,
+        "torch_version": "2.15.0+cu132",
+        "device_index": 0,
+        "gpu_uuid": "51a4cbf1-1651-3e22-37d3-3f9773de4128",
+        "torch": "2.15.0+cu132",
+        "cuda": "13.2"
+      },
+      "train": {
+        "variant": "factorial_c_lag0_halfblend",
+        "write_mode": "lag0",
+        "read_mode": "half_blended",
+        "d_ff": 1472,
+        "total_params": 55338208,
+        "non_emb_params": 29606624,
+        "steps_run": 1526,
+        "tokens_trained": 100007936,
+        "pair_init": true,
+        "compiled": true,
+        "final_train_loss": 4.29083,
+        "wall_time_s": 2712.27,
+        "steady_tok_s": 36819.7,
+        "peak_vram_mb": 9062.8
+      },
+      "eval_time_s": 20.47,
+      "val": {
+        "val_loss": 4.289230914786458,
+        "val_ppl": 72.91037264163784,
+        "bigram_ind_loss": 2.5800862772348085,
+        "bigram_ind_count": 35211,
+        "eval_tokens": 262144
+      },
+      "copy_probe": {
+        "512": {
+          "loss": 4.165464162826538,
+          "ppl": 64.42257807063639,
+          "acc": 0.307861328125,
+          "targets_per_sample": 256
+        },
+        "2048": {
+          "loss": 4.267256140708923,
+          "ppl": 71.32565930348474,
+          "acc": 0.29156494140625,
+          "targets_per_sample": 1024
+        }
+      },
+      "extrapolation": {
+        "2048": {
+          "loss": 4.254880098626018,
+          "ppl": 70.44836982568054,
+          "state_norm": 10.039182469248772,
+          "n_seqs": 128
+        },
+        "4096": {
+          "loss": 4.249381246045232,
+          "ppl": 70.06204776293507,
+          "state_norm": 10.077590726315975,
+          "n_seqs": 64
+        },
+        "8192": {
+          "loss": 4.246644262224436,
+          "ppl": 69.87055125272414,
+          "state_norm": 10.044756412506104,
+          "n_seqs": 32
+        },
+        "16384": {
+          "loss": 4.245118701830506,
+          "ppl": 69.76404077177372,
+          "state_norm": 9.980083607137203,
+          "n_seqs": 16
+        }
+      },
+      "wikitext103": {
+        "loss": 5.571773439645767,
+        "ppl": 262.89992320953223,
+        "eval_tokens": 131072
+      },
+      "lambada": {
+        "ppl": 33746.21908566305,
+        "word_nll": 10.426623662933707,
+        "acc": 0.009765625,
+        "n": 512
+      }
+    }
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "meta": {
+    "suite": "probe_qvx_gate",
+    "source_hash": "97e5657661dfae8f"
+  },
+  "runs": {
+    "suite3": {
+      "status": "done",
+      "manifest_hash": "71c1f9344041393e",
+      "config": {
+        "suite": "suite3",
+        "model": "grn_v3_qvx",
+        "d_model": 512,
+        "n_heads": 8,
+        "n_layers": 8,
+        "seq_len": 512,
+        "total_tokens": 100007936,
+        "batch_tokens": 65536,
+        "micro_bs": 16,
+        "lr_max": 0.0006,
+        "seed": 42,
+        "pair_init": true,
+        "compile": true,
+        "cache_hash": "722adc594121a873",
+        "source_hash": "97e5657661dfae8f",
+        "gpu": "NVIDIA GeForce RTX 4080 SUPER",
+        "uuid": "e47f3c10-0752-83ba-4c95-ba8b5f4fd650",
+        "torch": "2.15.0+cu132",
+        "cuda": "13.2"
+      },
+      "env": {
+        "device_name": "NVIDIA GeForce RTX 4080 SUPER",
+        "cuda_visible_devices": "1",
+        "cuda_device_order": "PCI_BUS_ID",
+        "total_vram_mb": 15995.2,
+        "torch_version": "2.15.0+cu132",
+        "device_index": 0,
+        "gpu_uuid": "e47f3c10-0752-83ba-4c95-ba8b5f4fd650",
+        "torch": "2.15.0+cu132",
+        "cuda": "13.2"
+      },
+      "train": {
+        "model": "grn_v3_qvx",
+        "d_ff": 1440,
+        "total_params": 55272672,
+        "non_emb_params": 29541088,
+        "steps_run": 1526,
+        "tokens_trained": 100007936,
+        "pair_init": true,
+        "compiled": true,
+        "final_train_loss": 4.20326,
+        "wall_time_s": 1439.48,
+        "steady_tok_s": 69459.2,
+        "peak_vram_mb": 9254.3
+      },
+      "eval_time_s": 15.78,
+      "val": {
+        "val_loss": 4.2061168029904366,
+        "val_ppl": 67.09548828144682,
+        "bigram_ind_loss": 1.950925151591699,
+        "bigram_ind_count": 35211,
+        "eval_tokens": 262144
+      },
+      "copy_probe": {
+        "512": {
+          "loss": 3.830927014350891,
+          "ppl": 46.10525866636356,
+          "acc": 0.341796875,
+          "targets_per_sample": 256
+        },
+        "2048": {
+          "loss": 4.14432767033577,
+          "ppl": 63.075200314448566,
+          "acc": 0.30816650390625,
+          "targets_per_sample": 1024
+        }
+      },
+      "extrapolation": {
+        "2048": {
+          "loss": 4.150819042697549,
+          "ppl": 63.48597673539889,
+          "state_norm": 25.406285624951124,
+          "n_seqs": 128
+        },
+        "4096": {
+          "loss": 4.141492299735546,
+          "ppl": 62.89661204747872,
+          "state_norm": 25.53238708153367,
+          "n_seqs": 64
+        },
+        "8192": {
+          "loss": 4.136865442618728,
+          "ppl": 62.60627061253463,
+          "state_norm": 25.486011408269405,
+          "n_seqs": 32
+        },
+        "16384": {
+          "loss": 4.134138632565737,
+          "ppl": 62.43578774727885,
+          "state_norm": 25.143774405121803,
+          "n_seqs": 16
+        }
+      },
+      "wikitext103": {
+        "loss": 5.177648037672043,
+        "ppl": 177.2653987769042,
+        "eval_tokens": 131072
+      },
+      "lambada": {
+        "ppl": 16833.778937325773,
+        "word_nll": 9.73114279776928,
+        "acc": 0.017578125,
+        "n": 512
+      }
+    }
+  }
+}

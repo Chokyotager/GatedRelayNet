@@ -1,0 +1,372 @@
+{
+  "meta": {
+    "env": {
+      "device_name": "NVIDIA GeForce RTX 4080 SUPER",
+      "cuda_visible_devices": "1",
+      "cuda_device_order": "PCI_BUS_ID",
+      "total_vram_mb": 15995.2,
+      "torch_version": "2.15.0+cu132",
+      "device_index": 0,
+      "gpu_uuid": "e47f3c10-0752-83ba-4c95-ba8b5f4fd650",
+      "torch": "2.15.0+cu132",
+      "cuda": "13.2"
+    },
+    "cache_hash": "722adc594121a873",
+    "source_hash": "86a61ed5e9526c1f"
+  },
+  "grn_v3": {
+    "checkpoint_sha256": "6514e3f6a03910c2bcbb1ada6ae5216c7565ea23b2f9d21679f294fa2634d428",
+    "cache_hash": "722adc594121a873",
+    "source_hash": "86a61ed5e9526c1f",
+    "gate_mechanics": {
+      "n_relay_heads": 6,
+      "n_semantic_heads": 6,
+      "relay_bank": {
+        "rho_overall_mean": 0.32658,
+        "rho_induction_mean": 0.30186,
+        "rho_non_induction_mean": 0.33151,
+        "rho_per_layer": [
+          0.2038,
+          0.2674,
+          0.2333,
+          0.2256,
+          0.2994,
+          0.2877,
+          0.3815,
+          0.3995,
+          0.4472,
+          0.358,
+          0.4126,
+          0.403
+        ],
+        "lambada_rho_prefix": 0.3349,
+        "lambada_rho_trigger": 0.31203,
+        "lambada_paired_t": -17.761,
+        "half_life_min_med_max": [
+          0.63,
+          66.77,
+          427.1
+        ],
+        "beta_mean": 0.2539,
+        "w_mean": 0.075,
+        "within_head_r_bw": 0.3013,
+        "state_norm_32k_mean": 77.39
+      },
+      "semantic_bank": {
+        "half_life_min_med_max": [
+          0.74,
+          23.45,
+          1069.32
+        ],
+        "beta_mean": 0.4073,
+        "w_mean": 0.0837,
+        "within_head_r_bw": 0.0739,
+        "state_norm_32k_mean": 365.68
+      },
+      "total_state_norm_32k_mean": 412.81
+    },
+    "position_bucketed_32k": {
+      "n_seqs": 8,
+      "total_tokens": 262144,
+      "overall_loss_exact": 3.464780064104283,
+      "overall_loss": 3.46478,
+      "overall_ppl": 31.969,
+      "buckets": {
+        "0-1K": {
+          "start": 0,
+          "end": 1024,
+          "loss": 3.59989,
+          "ppl": 36.594,
+          "tokens": 8192
+        },
+        "1K-2K": {
+          "start": 1024,
+          "end": 2048,
+          "loss": 3.53717,
+          "ppl": 34.37,
+          "tokens": 8192
+        },
+        "2K-4K": {
+          "start": 2048,
+          "end": 4096,
+          "loss": 3.48595,
+          "ppl": 32.653,
+          "tokens": 16384
+        },
+        "4K-8K": {
+          "start": 4096,
+          "end": 8192,
+          "loss": 3.53204,
+          "ppl": 34.194,
+          "tokens": 32768
+        },
+        "8K-16K": {
+          "start": 8192,
+          "end": 16384,
+          "loss": 3.38645,
+          "ppl": 29.561,
+          "tokens": 65536
+        },
+        "16K-32K": {
+          "start": 16384,
+          "end": 32768,
+          "loss": 3.47151,
+          "ppl": 32.185,
+          "tokens": 131072
+        }
+      }
+    },
+    "spaced_needle_retrieval": {
+      "512": {
+        "distance": 512,
+        "filler_len": 448,
+        "needle_len": 64,
+        "n_samples": 16,
+        "targets": 1008,
+        "zero_prefix4_overlap_verified": true,
+        "relocated_fillers": 0,
+        "primed_loss": 3.62976,
+        "unprimed_loss": 4.27046,
+        "retrieval_gain_nats": 0.6407,
+        "retrieval_gain_se": 0.11855,
+        "primed_acc": 0.3611,
+        "unprimed_acc": 0.2897,
+        "acc_gain": 0.0714
+      },
+      "1024": {
+        "distance": 1024,
+        "filler_len": 960,
+        "needle_len": 64,
+        "n_samples": 16,
+        "targets": 1008,
+        "zero_prefix4_overlap_verified": true,
+        "relocated_fillers": 0,
+        "primed_loss": 4.00834,
+        "unprimed_loss": 4.24412,
+        "retrieval_gain_nats": 0.23579,
+        "retrieval_gain_se": 0.07371,
+        "primed_acc": 0.3155,
+        "unprimed_acc": 0.2887,
+        "acc_gain": 0.0268
+      },
+      "2048": {
+        "distance": 2048,
+        "filler_len": 1984,
+        "needle_len": 64,
+        "n_samples": 16,
+        "targets": 1008,
+        "zero_prefix4_overlap_verified": true,
+        "relocated_fillers": 0,
+        "primed_loss": 4.21188,
+        "unprimed_loss": 4.30382,
+        "retrieval_gain_nats": 0.09194,
+        "retrieval_gain_se": 0.03888,
+        "primed_acc": 0.2986,
+        "unprimed_acc": 0.2927,
+        "acc_gain": 0.006
+      },
+      "4096": {
+        "distance": 4096,
+        "filler_len": 4032,
+        "needle_len": 64,
+        "n_samples": 16,
+        "targets": 1008,
+        "zero_prefix4_overlap_verified": true,
+        "relocated_fillers": 0,
+        "primed_loss": 4.40169,
+        "unprimed_loss": 4.41357,
+        "retrieval_gain_nats": 0.01188,
+        "retrieval_gain_se": 0.00768,
+        "primed_acc": 0.2927,
+        "unprimed_acc": 0.2927,
+        "acc_gain": 0.0
+      },
+      "8192": {
+        "distance": 8192,
+        "filler_len": 8128,
+        "needle_len": 64,
+        "n_samples": 16,
+        "targets": 1008,
+        "zero_prefix4_overlap_verified": true,
+        "relocated_fillers": 0,
+        "primed_loss": 4.40629,
+        "unprimed_loss": 4.40816,
+        "retrieval_gain_nats": 0.00187,
+        "retrieval_gain_se": 0.00113,
+        "primed_acc": 0.2778,
+        "unprimed_acc": 0.2768,
+        "acc_gain": 0.001
+      },
+      "16384": {
+        "distance": 16384,
+        "filler_len": 16320,
+        "needle_len": 64,
+        "n_samples": 16,
+        "targets": 1008,
+        "zero_prefix4_overlap_verified": true,
+        "relocated_fillers": 1,
+        "primed_loss": 4.40346,
+        "unprimed_loss": 4.40368,
+        "retrieval_gain_nats": 0.00022,
+        "retrieval_gain_se": 0.00017,
+        "primed_acc": 0.2827,
+        "unprimed_acc": 0.2837,
+        "acc_gain": -0.001
+      }
+    }
+  },
+  "mamba2": {
+    "checkpoint_sha256": "8fff8bca3b2d9070dbe56bf7136786de6b8ad63b284b4152efc436521cc35aef",
+    "cache_hash": "722adc594121a873",
+    "source_hash": "86a61ed5e9526c1f",
+    "position_bucketed_32k": {
+      "n_seqs": 8,
+      "total_tokens": 262144,
+      "overall_loss_exact": 3.6898344002611494,
+      "overall_loss": 3.68983,
+      "overall_ppl": 40.038,
+      "buckets": {
+        "0-1K": {
+          "start": 0,
+          "end": 1024,
+          "loss": 3.80359,
+          "ppl": 44.862,
+          "tokens": 8192
+        },
+        "1K-2K": {
+          "start": 1024,
+          "end": 2048,
+          "loss": 3.72087,
+          "ppl": 41.3,
+          "tokens": 8192
+        },
+        "2K-4K": {
+          "start": 2048,
+          "end": 4096,
+          "loss": 3.70922,
+          "ppl": 40.822,
+          "tokens": 16384
+        },
+        "4K-8K": {
+          "start": 4096,
+          "end": 8192,
+          "loss": 3.75615,
+          "ppl": 42.784,
+          "tokens": 32768
+        },
+        "8K-16K": {
+          "start": 8192,
+          "end": 16384,
+          "loss": 3.61255,
+          "ppl": 37.06,
+          "tokens": 65536
+        },
+        "16K-32K": {
+          "start": 16384,
+          "end": 32768,
+          "loss": 3.70042,
+          "ppl": 40.464,
+          "tokens": 131072
+        }
+      }
+    },
+    "spaced_needle_retrieval": {
+      "512": {
+        "distance": 512,
+        "filler_len": 448,
+        "needle_len": 64,
+        "n_samples": 16,
+        "targets": 1008,
+        "zero_prefix4_overlap_verified": true,
+        "relocated_fillers": 0,
+        "primed_loss": 4.25223,
+        "unprimed_loss": 4.41364,
+        "retrieval_gain_nats": 0.16141,
+        "retrieval_gain_se": 0.03297,
+        "primed_acc": 0.2897,
+        "unprimed_acc": 0.2768,
+        "acc_gain": 0.0129
+      },
+      "1024": {
+        "distance": 1024,
+        "filler_len": 960,
+        "needle_len": 64,
+        "n_samples": 16,
+        "targets": 1008,
+        "zero_prefix4_overlap_verified": true,
+        "relocated_fillers": 0,
+        "primed_loss": 4.39913,
+        "unprimed_loss": 4.43046,
+        "retrieval_gain_nats": 0.03133,
+        "retrieval_gain_se": 0.01059,
+        "primed_acc": 0.2778,
+        "unprimed_acc": 0.2768,
+        "acc_gain": 0.001
+      },
+      "2048": {
+        "distance": 2048,
+        "filler_len": 1984,
+        "needle_len": 64,
+        "n_samples": 16,
+        "targets": 1008,
+        "zero_prefix4_overlap_verified": true,
+        "relocated_fillers": 0,
+        "primed_loss": 4.44994,
+        "unprimed_loss": 4.45271,
+        "retrieval_gain_nats": 0.00276,
+        "retrieval_gain_se": 0.00143,
+        "primed_acc": 0.2698,
+        "unprimed_acc": 0.2688,
+        "acc_gain": 0.001
+      },
+      "4096": {
+        "distance": 4096,
+        "filler_len": 4032,
+        "needle_len": 64,
+        "n_samples": 16,
+        "targets": 1008,
+        "zero_prefix4_overlap_verified": true,
+        "relocated_fillers": 0,
+        "primed_loss": 4.48019,
+        "unprimed_loss": 4.48038,
+        "retrieval_gain_nats": 0.00019,
+        "retrieval_gain_se": 0.00026,
+        "primed_acc": 0.2837,
+        "unprimed_acc": 0.2847,
+        "acc_gain": -0.001
+      },
+      "8192": {
+        "distance": 8192,
+        "filler_len": 8128,
+        "needle_len": 64,
+        "n_samples": 16,
+        "targets": 1008,
+        "zero_prefix4_overlap_verified": true,
+        "relocated_fillers": 0,
+        "primed_loss": 4.49952,
+        "unprimed_loss": 4.49997,
+        "retrieval_gain_nats": 0.00045,
+        "retrieval_gain_se": 0.00022,
+        "primed_acc": 0.2698,
+        "unprimed_acc": 0.2688,
+        "acc_gain": 0.001
+      },
+      "16384": {
+        "distance": 16384,
+        "filler_len": 16320,
+        "needle_len": 64,
+        "n_samples": 16,
+        "targets": 1008,
+        "zero_prefix4_overlap_verified": true,
+        "relocated_fillers": 1,
+        "primed_loss": 4.55356,
+        "unprimed_loss": 4.55333,
+        "retrieval_gain_nats": -0.00023,
+        "retrieval_gain_se": 0.00029,
+        "primed_acc": 0.2619,
+        "unprimed_acc": 0.2619,
+        "acc_gain": 0.0
+      }
+    }
+  }
+}

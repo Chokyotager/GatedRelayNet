@@ -1,0 +1,13 @@
+# Core standalone library (grn.py, example.py, tests/)
+torch>=2.4.0
+
+# Optional: GPU-accelerated Triton v2 kernels (grn_triton.py, Linux + CUDA)
+triton>=3.0.0; sys_platform == "linux"
+
+# Experiments, data preparation, evaluation, and table reproduction (experiments/)
+numpy>=1.24.0
+scipy>=1.11.0
+tiktoken>=0.7.0
+datasets>=2.18.0
+tqdm>=4.66.0
+matplotlib>=3.8.0

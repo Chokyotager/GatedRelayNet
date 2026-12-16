@@ -1,0 +1,35 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+
+# Training artifacts, datasets, and third-party clones
+data_cache/
+checkpoints/
+checkpoints_*/
+third_party/
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.lock
+*.log
+
+# LaTeX build artifacts
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.out
+*.synctex.gz
+*.toc
+
+# OS / editor noise
+.DS_Store
+.vscode/
+.idea/

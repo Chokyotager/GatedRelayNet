@@ -1,0 +1,268 @@
+{
+  "resume_state": {},
+  "meta": {
+    "suite": "4_v3",
+    "env": {
+      "device_name": "NVIDIA GeForce RTX 4080 SUPER",
+      "cuda_visible_devices": "1",
+      "cuda_device_order": "PCI_BUS_ID",
+      "total_vram_mb": 15995.2,
+      "torch_version": "2.15.0+cu132",
+      "device_index": 0,
+      "gpu_uuid": "e47f3c10-0752-83ba-4c95-ba8b5f4fd650",
+      "torch": "2.15.0+cu132",
+      "cuda": "13.2"
+    },
+    "cache_hash": "722adc594121a873"
+  },
+  "runs": {
+    "grn_v3": {
+      "status": "done",
+      "manifest_hash": "254d65f9fb075e3f",
+      "manifest": {
+        "cfg": {
+          "suite": "4_v3",
+          "variant": "grn_v3",
+          "d_model": 256,
+          "n_heads": 4,
+          "n_layers": 4,
+          "seq_len": 512,
+          "total_tokens": 350486528,
+          "steps_per_ckpt": 382,
+          "batch_tokens": 65536,
+          "micro_bs": 16,
+          "grad_checkpointing": false,
+          "lr_max": 0.0008,
+          "seed": 42,
+          "compile": true
+        },
+        "source_hash": "f87808f8d5c36e1a",
+        "cache_hash": "722adc594121a873",
+        "env": {
+          "device_name": "NVIDIA GeForce RTX 4080 SUPER",
+          "cuda_visible_devices": "1",
+          "cuda_device_order": "PCI_BUS_ID",
+          "total_vram_mb": 15995.2,
+          "torch_version": "2.15.0+cu132",
+          "device_index": 0,
+          "gpu_uuid": "e47f3c10-0752-83ba-4c95-ba8b5f4fd650",
+          "torch": "2.15.0+cu132",
+          "cuda": "13.2"
+        }
+      },
+      "train": {
+        "mixer": "grn_v3",
+        "d_model": 256,
+        "n_heads": 4,
+        "n_layers": 4,
+        "d_ff": 640,
+        "seq_len": 512,
+        "total_params": 16378424,
+        "non_emb_params": 3512632,
+        "batch_tokens": 65536,
+        "micro_bs": 16,
+        "grad_accum": 8,
+        "grad_checkpointing": false,
+        "compiled": true,
+        "pair_init": false,
+        "lr_max": 0.0008,
+        "seed": 42,
+        "steps_run": 5348,
+        "planned_steps": 5348,
+        "tokens_trained": 350486528,
+        "final_train_loss": 4.05167,
+        "wall_time_s": 2143.52,
+        "avg_tok_s": 163509.7,
+        "steady_tok_s": 163507.5,
+        "peak_vram_mb": 6654.0,
+        "trajectory": [
+          {
+            "step": 382,
+            "tokens": 25034752,
+            "val_ppl": 257.65541203413494,
+            "val_loss": 5.5516230799257755,
+            "bigram_ind_loss": 3.9970321913118414,
+            "copy_512_loss": 5.409373879432678,
+            "copy_512_acc": 0.22509765625,
+            "copy_1024_loss": 5.437990307807922,
+            "copy_1024_acc": 0.2191162109375
+          },
+          {
+            "step": 764,
+            "tokens": 50069504,
+            "val_ppl": 129.48845648379822,
+            "val_loss": 4.863591738045216,
+            "bigram_ind_loss": 2.806410518942112,
+            "copy_512_loss": 4.591993808746338,
+            "copy_512_acc": 0.283935546875,
+            "copy_1024_loss": 4.713563919067383,
+            "copy_1024_acc": 0.270751953125
+          },
+          {
+            "step": 1146,
+            "tokens": 75104256,
+            "val_ppl": 98.89780219036763,
+            "val_loss": 4.594087015837431,
+            "bigram_ind_loss": 2.3463978044372786,
+            "copy_512_loss": 4.308114409446716,
+            "copy_512_acc": 0.305908203125,
+            "copy_1024_loss": 4.447853922843933,
+            "copy_1024_acc": 0.28759765625
+          },
+          {
+            "step": 1528,
+            "tokens": 100139008,
+            "val_ppl": 85.78683237694656,
+            "val_loss": 4.451865525916219,
+            "bigram_ind_loss": 2.140775918615243,
+            "copy_512_loss": 4.131200194358826,
+            "copy_512_acc": 0.306640625,
+            "copy_1024_loss": 4.305506467819214,
+            "copy_1024_acc": 0.29150390625
+          },
+          {
+            "step": 1910,
+            "tokens": 125173760,
+            "val_ppl": 78.2281627706588,
+            "val_loss": 4.359629720449448,
+            "bigram_ind_loss": 1.9919742747710898,
+            "copy_512_loss": 4.01118391752243,
+            "copy_512_acc": 0.322265625,
+            "copy_1024_loss": 4.199541926383972,
+            "copy_1024_acc": 0.3001708984375
+          },
+          {
+            "step": 2292,
+            "tokens": 150208512,
+            "val_ppl": 73.42616018351264,
+            "val_loss": 4.296280277892947,
+            "bigram_ind_loss": 1.9240719744118493,
+            "copy_512_loss": 3.9242789149284363,
+            "copy_512_acc": 0.32421875,
+            "copy_1024_loss": 4.1227627992630005,
+            "copy_1024_acc": 0.306396484375
+          },
+          {
+            "step": 2674,
+            "tokens": 175243264,
+            "val_ppl": 69.68300334692414,
+            "val_loss": 4.243956433609128,
+            "bigram_ind_loss": 1.8400194304001125,
+            "copy_512_loss": 3.861863374710083,
+            "copy_512_acc": 0.32666015625,
+            "copy_1024_loss": 4.0772929191589355,
+            "copy_1024_acc": 0.3116455078125
+          },
+          {
+            "step": 3056,
+            "tokens": 200278016,
+            "val_ppl": 66.71193905703828,
+            "val_loss": 4.200383933261037,
+            "bigram_ind_loss": 1.829938361755182,
+            "copy_512_loss": 3.8270642161369324,
+            "copy_512_acc": 0.328857421875,
+            "copy_1024_loss": 4.050228238105774,
+            "copy_1024_acc": 0.3134765625
+          },
+          {
+            "step": 3438,
+            "tokens": 225312768,
+            "val_ppl": 64.25020494365707,
+            "val_loss": 4.162784913554788,
+            "bigram_ind_loss": 1.7770004972325875,
+            "copy_512_loss": 3.7633935809135437,
+            "copy_512_acc": 0.3330078125,
+            "copy_1024_loss": 4.000324845314026,
+            "copy_1024_acc": 0.3177490234375
+          },
+          {
+            "step": 3820,
+            "tokens": 250347520,
+            "val_ppl": 62.408295330722986,
+            "val_loss": 4.133698204532266,
+            "bigram_ind_loss": 1.7397443148363338,
+            "copy_512_loss": 3.712587833404541,
+            "copy_512_acc": 0.341552734375,
+            "copy_1024_loss": 3.965069890022278,
+            "copy_1024_acc": 0.322021484375
+          },
+          {
+            "step": 4202,
+            "tokens": 275382272,
+            "val_ppl": 61.12158683489081,
+            "val_loss": 4.112865107133985,
+            "bigram_ind_loss": 1.7345575087418028,
+            "copy_512_loss": 3.6961593627929688,
+            "copy_512_acc": 0.33544921875,
+            "copy_1024_loss": 3.9513989686965942,
+            "copy_1024_acc": 0.32470703125
+          },
+          {
+            "step": 4584,
+            "tokens": 300417024,
+            "val_ppl": 59.94532773494095,
+            "val_loss": 4.093432942405343,
+            "bigram_ind_loss": 1.7101687778857393,
+            "copy_512_loss": 3.668851137161255,
+            "copy_512_acc": 0.3427734375,
+            "copy_1024_loss": 3.929407238960266,
+            "copy_1024_acc": 0.3275146484375
+          },
+          {
+            "step": 4966,
+            "tokens": 325451776,
+            "val_ppl": 59.225830538640935,
+            "val_loss": 4.081357773393393,
+            "bigram_ind_loss": 1.705080217227815,
+            "copy_512_loss": 3.6587045192718506,
+            "copy_512_acc": 0.34375,
+            "copy_1024_loss": 3.9249778389930725,
+            "copy_1024_acc": 0.3232421875
+          },
+          {
+            "step": 5348,
+            "tokens": 350486528,
+            "val_ppl": 58.7250789930076,
+            "val_loss": 4.072866875678301,
+            "bigram_ind_loss": 1.6848145202947,
+            "copy_512_loss": 3.634402275085449,
+            "copy_512_acc": 0.3486328125,
+            "copy_1024_loss": 3.90510630607605,
+            "copy_1024_acc": 0.328857421875
+          }
+        ]
+      },
+      "extrapolation": {
+        "512": {
+          "loss": 4.072866901755333,
+          "ppl": 58.725080524383394,
+          "state_norm": 10.469858177471906,
+          "n_seqs": 512
+        },
+        "8192": {
+          "loss": 3.9995932765305042,
+          "ppl": 54.575948199444184,
+          "state_norm": 11.173784576356411,
+          "n_seqs": 32
+        },
+        "16384": {
+          "loss": 3.9966256823390722,
+          "ppl": 54.41422900972285,
+          "state_norm": 11.155198011547327,
+          "n_seqs": 16
+        }
+      },
+      "wikitext103": {
+        "loss": 5.023033693432808,
+        "ppl": 151.87133671863856,
+        "eval_tokens": 131072
+      },
+      "lambada": {
+        "ppl": 5868.772371787068,
+        "word_nll": 8.677400754968403,
+        "acc": 0.044921875,
+        "n": 512
+      }
+    }
+  }
+}

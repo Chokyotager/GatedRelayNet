@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use Gated Relay Networks in your research, please cite it using the metadata below."
+title: "Gated Relay Networks: dual-lag delta rules for linear-time sequence modelling"
+type: software
+authors:
+  - family-names: "Lam"
+    given-names: "Hilbert Yuen In"
+date-released: "2026-12-16"
+doi: "10.5281/zenodo.25278460"
+license: MIT
+repository-code: "https://github.com/Chokyotager/GatedRelayNet"
+keywords:
+  - linear-attention
+  - delta-rule
+  - fast-weights
+  - sequence-modeling
+  - language-models
+  - triton

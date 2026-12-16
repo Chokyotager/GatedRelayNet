@@ -1,0 +1,225 @@
+{
+  "gpu": "NVIDIA GeForce RTX 4080 SUPER",
+  "train": {
+    "Transformer (SDPA)": {
+      "512": {
+        "oom": false,
+        "tok_s": 38755.4,
+        "vram_mb": 3542.7,
+        "bs": 32,
+        "tokens_per_iter": 16384
+      },
+      "2048": {
+        "oom": false,
+        "tok_s": 36317.6,
+        "vram_mb": 3546.2,
+        "bs": 8,
+        "tokens_per_iter": 16384
+      },
+      "8192": {
+        "oom": false,
+        "tok_s": 29993.0,
+        "vram_mb": 3546.2,
+        "bs": 2,
+        "tokens_per_iter": 16384
+      },
+      "16384": {
+        "oom": false,
+        "tok_s": 23913.4,
+        "vram_mb": 3546.2,
+        "bs": 1,
+        "tokens_per_iter": 16384
+      },
+      "32768": {
+        "oom": false,
+        "tok_s": 16955.9,
+        "vram_mb": 4485.2,
+        "bs": 1,
+        "tokens_per_iter": 32768
+      },
+      "65536": {
+        "oom": false,
+        "tok_s": 11020.0,
+        "vram_mb": 7351.0,
+        "bs": 1,
+        "tokens_per_iter": 65536
+      }
+    },
+    "Transformer (SDPA+compile)": {
+      "512": {
+        "oom": false,
+        "tok_s": 47714.1,
+        "vram_mb": 3548.0,
+        "bs": 32,
+        "tokens_per_iter": 16384
+      },
+      "2048": {
+        "oom": false,
+        "tok_s": 44544.2,
+        "vram_mb": 3549.2,
+        "bs": 8,
+        "tokens_per_iter": 16384
+      },
+      "8192": {
+        "oom": false,
+        "tok_s": 35207.2,
+        "vram_mb": 3549.2,
+        "bs": 2,
+        "tokens_per_iter": 16384
+      },
+      "16384": {
+        "oom": false,
+        "tok_s": 27211.1,
+        "vram_mb": 3549.2,
+        "bs": 1,
+        "tokens_per_iter": 16384
+      },
+      "32768": {
+        "oom": false,
+        "tok_s": 18817.5,
+        "vram_mb": 4314.2,
+        "bs": 1,
+        "tokens_per_iter": 32768
+      },
+      "65536": {
+        "oom": false,
+        "tok_s": 11832.7,
+        "vram_mb": 6599.4,
+        "bs": 1,
+        "tokens_per_iter": 65536
+      }
+    },
+    "GRN-v3 (Triton v2 BF16)": {
+      "512": {
+        "oom": false,
+        "tok_s": 20273.5,
+        "vram_mb": 3804.3,
+        "bs": 32,
+        "tokens_per_iter": 16384
+      },
+      "2048": {
+        "oom": false,
+        "tok_s": 20452.8,
+        "vram_mb": 3797.8,
+        "bs": 8,
+        "tokens_per_iter": 16384
+      },
+      "8192": {
+        "oom": false,
+        "tok_s": 20643.2,
+        "vram_mb": 3798.9,
+        "bs": 2,
+        "tokens_per_iter": 16384
+      },
+      "16384": {
+        "oom": false,
+        "tok_s": 20567.8,
+        "vram_mb": 3793.9,
+        "bs": 1,
+        "tokens_per_iter": 16384
+      },
+      "32768": {
+        "oom": false,
+        "tok_s": 19752.8,
+        "vram_mb": 5974.3,
+        "bs": 1,
+        "tokens_per_iter": 32768
+      },
+      "65536": {
+        "oom": false,
+        "tok_s": 19485.5,
+        "vram_mb": 10342.2,
+        "bs": 1,
+        "tokens_per_iter": 65536
+      }
+    },
+    "GRN-v3 (Triton v2+compile)": {
+      "512": {
+        "oom": false,
+        "tok_s": 35330.3,
+        "vram_mb": 3553.2,
+        "bs": 32,
+        "tokens_per_iter": 16384
+      },
+      "2048": {
+        "oom": false,
+        "tok_s": 35782.2,
+        "vram_mb": 3551.4,
+        "bs": 8,
+        "tokens_per_iter": 16384
+      },
+      "8192": {
+        "oom": false,
+        "tok_s": 36664.7,
+        "vram_mb": 3549.4,
+        "bs": 2,
+        "tokens_per_iter": 16384
+      },
+      "16384": {
+        "oom": false,
+        "tok_s": 36429.4,
+        "vram_mb": 3551.4,
+        "bs": 1,
+        "tokens_per_iter": 16384
+      },
+      "32768": {
+        "oom": false,
+        "tok_s": 36221.0,
+        "vram_mb": 4833.2,
+        "bs": 1,
+        "tokens_per_iter": 32768
+      },
+      "65536": {
+        "oom": false,
+        "tok_s": 36079.8,
+        "vram_mb": 8055.5,
+        "bs": 1,
+        "tokens_per_iter": 65536
+      }
+    },
+    "GRN-v3 (Triton v2 TF32+cmp)": {
+      "512": {
+        "oom": false,
+        "tok_s": 35141.0,
+        "vram_mb": 3554.5,
+        "bs": 32,
+        "tokens_per_iter": 16384
+      },
+      "2048": {
+        "oom": false,
+        "tok_s": 35959.4,
+        "vram_mb": 3551.8,
+        "bs": 8,
+        "tokens_per_iter": 16384
+      },
+      "8192": {
+        "oom": false,
+        "tok_s": 36038.5,
+        "vram_mb": 3551.8,
+        "bs": 2,
+        "tokens_per_iter": 16384
+      },
+      "16384": {
+        "oom": false,
+        "tok_s": 35753.2,
+        "vram_mb": 3552.8,
+        "bs": 1,
+        "tokens_per_iter": 16384
+      },
+      "32768": {
+        "oom": false,
+        "tok_s": 35805.5,
+        "vram_mb": 4831.0,
+        "bs": 1,
+        "tokens_per_iter": 32768
+      },
+      "65536": {
+        "oom": false,
+        "tok_s": 35318.4,
+        "vram_mb": 8053.2,
+        "bs": 1,
+        "tokens_per_iter": 65536
+      }
+    }
+  }
+}

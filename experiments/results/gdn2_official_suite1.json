@@ -1,0 +1,835 @@
+{
+  "resume_state": {},
+  "meta": {
+    "suite": "gdn2_official_suite1",
+    "nvlabs_provenance": {
+      "repo_url": "https://github.com/NVlabs/GatedDeltaNet-2",
+      "commit": "de8476de0fecae08fc16f0bf3154900244c61c73",
+      "gdn2_py_sha256": "5d93765adcb4e9bf755e7d4160a01d4e2ee8438ec55759d17903223dd18b0324",
+      "chunk_gdn2_py_sha256": "da5ea0f1e2f34b24d667dce5445ab9abc5c212e6ec9dc1f31e0873bdca44e37c",
+      "fused_recurrent_gdn2_py_sha256": "3f3fc7ccb58ca8d5aeb6afcf47f5729ddb43dbd387014e3f19cd359ade54c6a5"
+    },
+    "fla_version": "0.6.1",
+    "triton_version": "3.5.0",
+    "torch_version": "2.9.0+cu128",
+    "cuda_version": "12.8",
+    "source_hash": "8310bbd643699ce7"
+  },
+  "runs": {
+    "gdn2_official_seed123": {
+      "status": "done",
+      "manifest_hash": "a5951cc04f0de726",
+      "config": {
+        "suite": "gdn2_official_suite1",
+        "model": "gdn2_official",
+        "run_key": "gdn2_official_seed123",
+        "seed": 123,
+        "d_model": 768,
+        "n_heads": 12,
+        "n_layers": 12,
+        "head_dim": 64,
+        "expand_v": 1.0,
+        "allow_neg_eigval": false,
+        "use_short_conv": true,
+        "conv_size": 4,
+        "conv_bias": false,
+        "norm_eps": 1e-05,
+        "beta_guard": true,
+        "seq_len": 1024,
+        "total_tokens": 300023808,
+        "batch_tokens": 65536,
+        "micro_bs": 4,
+        "grad_checkpointing": false,
+        "lr_max": 0.0006,
+        "weight_decay": 0.1,
+        "betas": [
+          0.9,
+          0.95
+        ],
+        "grad_clip": 1.0,
+        "warmup_frac": 0.05,
+        "min_lr_ratio": 0.1,
+        "compile": true,
+        "train_cache_digest": "722adc594121a873",
+        "eval_cache_hash": "722adc594121a873",
+        "nvlabs_commit": "de8476de0fecae08fc16f0bf3154900244c61c73",
+        "gdn2_py_sha256": "5d93765adcb4e9bf755e7d4160a01d4e2ee8438ec55759d17903223dd18b0324",
+        "chunk_gdn2_py_sha256": "da5ea0f1e2f34b24d667dce5445ab9abc5c212e6ec9dc1f31e0873bdca44e37c",
+        "source_hash": "8310bbd643699ce7",
+        "gpu": "NVIDIA GeForce RTX 4070 Ti SUPER",
+        "uuid": "51a4cbf1-1651-3e22-37d3-3f9773de4128",
+        "torch": "2.9.0+cu128",
+        "triton": "3.5.0",
+        "cuda": "12.8",
+        "fla": "0.6.1"
+      },
+      "env": {
+        "device_name": "NVIDIA GeForce RTX 4070 Ti SUPER",
+        "cuda_visible_devices": "0",
+        "cuda_device_order": "PCI_BUS_ID",
+        "total_vram_mb": 15994.9,
+        "torch_version": "2.9.0+cu128",
+        "device_index": 0,
+        "gpu_uuid": "51a4cbf1-1651-3e22-37d3-3f9773de4128",
+        "torch": "2.9.0+cu128",
+        "cuda": "12.8"
+      },
+      "checkpoint": "results/checkpoints_gdn2_official/suite1_gdn2_official_seed123.pt",
+      "checkpoint_sha256": "b686734751d371fcd31ff6414ca112dbd19d1758e6d13c3065d12590574ef46b",
+      "train": {
+        "model": "gdn2_official",
+        "seed": 123,
+        "d_ff": 1536,
+        "grad_checkpointing": false,
+        "total_params": 126040464,
+        "non_emb_params": 87443088,
+        "steps_run": 4578,
+        "tokens_trained": 300023808,
+        "compiled": true,
+        "final_train_loss": 3.5658,
+        "wall_time_s": 10699.8,
+        "steady_tok_s": 28033.4,
+        "peak_vram_mb": 7043.5,
+        "trajectory": [
+          {
+            "step": 1526,
+            "tokens": 100007936,
+            "val_loss": 4.0514463894069195,
+            "val_ppl": 57.48053618721239,
+            "bigram_ind_loss": 2.136990673802553,
+            "lambada_ppl": 9494.557813870302,
+            "lambada_acc": 0.033203125
+          },
+          {
+            "step": 3052,
+            "tokens": 200015872,
+            "val_loss": 3.711598340421915,
+            "val_ppl": 40.919157029613885,
+            "bigram_ind_loss": 1.6765464158875425,
+            "lambada_ppl": 2287.323833600278,
+            "lambada_acc": 0.07421875
+          },
+          {
+            "step": 4578,
+            "tokens": 300023808,
+            "val_loss": 3.5908073745667934,
+            "val_ppl": 36.26334221066775,
+            "bigram_ind_loss": 1.5804744886972513,
+            "lambada_ppl": 1310.9803604884721,
+            "lambada_acc": 0.107421875
+          }
+        ]
+      },
+      "eval_time_s": 44.32,
+      "val": {
+        "val_loss": 3.5908073745667934,
+        "val_ppl": 36.26334221066775,
+        "bigram_ind_loss": 1.5804744886972513,
+        "bigram_ind_count": 43917,
+        "eval_tokens": 262144
+      },
+      "copy_probe": {
+        "512": {
+          "loss": 3.2513463497161865,
+          "ppl": 25.82508611904185,
+          "acc": 0.389892578125,
+          "targets_per_sample": 256
+        },
+        "1024": {
+          "loss": 3.4777876138687134,
+          "ppl": 32.38798801789467,
+          "acc": 0.366455078125,
+          "targets_per_sample": 512
+        },
+        "2048": {
+          "loss": 3.5670060515403748,
+          "ppl": 35.41041732405964,
+          "acc": 0.35662841796875,
+          "targets_per_sample": 1024
+        }
+      },
+      "extrapolation": {
+        "1024": {
+          "loss": 3.590807367116213,
+          "ppl": 36.2633419404848,
+          "state_norm": 16.76785907521844,
+          "n_seqs": 256
+        },
+        "2048": {
+          "loss": 3.5662532076239586,
+          "ppl": 35.38376883913298,
+          "state_norm": 16.891646151741348,
+          "n_seqs": 128
+        },
+        "4096": {
+          "loss": 3.5541621763259172,
+          "ppl": 34.9585186202154,
+          "state_norm": 16.96122438708941,
+          "n_seqs": 64
+        },
+        "8192": {
+          "loss": 3.548203267157078,
+          "ppl": 34.75082341608856,
+          "state_norm": 16.999701976776123,
+          "n_seqs": 32
+        },
+        "16384": {
+          "loss": 3.5444557294249535,
+          "ppl": 34.62083711053443,
+          "state_norm": 16.775912751754124,
+          "n_seqs": 16
+        },
+        "32768": {
+          "loss": 3.543180987238884,
+          "ppl": 34.576732585874055,
+          "state_norm": 16.934364120165508,
+          "n_seqs": 8
+        }
+      },
+      "wikitext103": {
+        "loss": 4.427382092922926,
+        "ppl": 83.7119796184951,
+        "eval_tokens": 131072
+      },
+      "lambada": {
+        "ppl": 1310.9803604884721,
+        "word_nll": 7.178530503093498,
+        "acc": 0.107421875,
+        "n": 512
+      },
+      "zeroshot": {
+        "piqa": {
+          "acc": 0.5930359085963003,
+          "acc_norm": 0.5914036996735582,
+          "n": 1838
+        },
+        "hellaswag": {
+          "acc": 0.316,
+          "acc_norm": 0.3,
+          "n": 500
+        },
+        "winogrande": {
+          "acc": 0.510655090765588,
+          "acc_norm": 0.510655090765588,
+          "n": 1267
+        },
+        "arc_easy": {
+          "acc": 0.4246632996632997,
+          "acc_norm": 0.37457912457912457,
+          "n": 2376
+        }
+      }
+    },
+    "gdn2_official_seed42": {
+      "status": "done",
+      "manifest_hash": "7ea351c6aaa25212",
+      "config": {
+        "suite": "gdn2_official_suite1",
+        "model": "gdn2_official",
+        "run_key": "gdn2_official_seed42",
+        "seed": 42,
+        "d_model": 768,
+        "n_heads": 12,
+        "n_layers": 12,
+        "head_dim": 64,
+        "expand_v": 1.0,
+        "allow_neg_eigval": false,
+        "use_short_conv": true,
+        "conv_size": 4,
+        "conv_bias": false,
+        "norm_eps": 1e-05,
+        "beta_guard": true,
+        "seq_len": 1024,
+        "total_tokens": 300023808,
+        "batch_tokens": 65536,
+        "micro_bs": 4,
+        "grad_checkpointing": false,
+        "lr_max": 0.0006,
+        "weight_decay": 0.1,
+        "betas": [
+          0.9,
+          0.95
+        ],
+        "grad_clip": 1.0,
+        "warmup_frac": 0.05,
+        "min_lr_ratio": 0.1,
+        "compile": true,
+        "train_cache_digest": "722adc594121a873",
+        "eval_cache_hash": "722adc594121a873",
+        "nvlabs_commit": "de8476de0fecae08fc16f0bf3154900244c61c73",
+        "gdn2_py_sha256": "5d93765adcb4e9bf755e7d4160a01d4e2ee8438ec55759d17903223dd18b0324",
+        "chunk_gdn2_py_sha256": "da5ea0f1e2f34b24d667dce5445ab9abc5c212e6ec9dc1f31e0873bdca44e37c",
+        "source_hash": "8310bbd643699ce7",
+        "gpu": "NVIDIA GeForce RTX 4080 SUPER",
+        "uuid": "e47f3c10-0752-83ba-4c95-ba8b5f4fd650",
+        "torch": "2.9.0+cu128",
+        "triton": "3.5.0",
+        "cuda": "12.8",
+        "fla": "0.6.1"
+      },
+      "env": {
+        "device_name": "NVIDIA GeForce RTX 4080 SUPER",
+        "cuda_visible_devices": "1",
+        "cuda_device_order": "PCI_BUS_ID",
+        "total_vram_mb": 15995.2,
+        "torch_version": "2.9.0+cu128",
+        "device_index": 0,
+        "gpu_uuid": "e47f3c10-0752-83ba-4c95-ba8b5f4fd650",
+        "torch": "2.9.0+cu128",
+        "cuda": "12.8"
+      },
+      "checkpoint": "results/checkpoints_gdn2_official/suite1_gdn2_official_seed42.pt",
+      "checkpoint_sha256": "2f411d33bbd877e7eb323e89050f76bc175a5e138dd976eb2ce5f30d9744512f",
+      "train": {
+        "model": "gdn2_official",
+        "seed": 42,
+        "d_ff": 1536,
+        "grad_checkpointing": false,
+        "total_params": 126040464,
+        "non_emb_params": 87443088,
+        "steps_run": 4578,
+        "tokens_trained": 300023808,
+        "compiled": true,
+        "final_train_loss": 3.58663,
+        "wall_time_s": 8576.33,
+        "steady_tok_s": 34983.5,
+        "peak_vram_mb": 7037.3,
+        "trajectory": [
+          {
+            "step": 1526,
+            "tokens": 100007936,
+            "val_loss": 4.052225634455681,
+            "val_ppl": 57.52534506671775,
+            "bigram_ind_loss": 2.122953498173757,
+            "lambada_ppl": 10499.817709950146,
+            "lambada_acc": 0.02734375
+          },
+          {
+            "step": 3052,
+            "tokens": 200015872,
+            "val_loss": 3.717558925971389,
+            "val_ppl": 41.16378751187931,
+            "bigram_ind_loss": 1.7002738790900573,
+            "lambada_ppl": 2139.466541788632,
+            "lambada_acc": 0.064453125
+          },
+          {
+            "step": 4578,
+            "tokens": 300023808,
+            "val_loss": 3.595560535788536,
+            "val_ppl": 36.43611801296914,
+            "bigram_ind_loss": 1.5939988169016581,
+            "lambada_ppl": 1369.8853352511346,
+            "lambada_acc": 0.095703125
+          }
+        ]
+      },
+      "eval_time_s": 69.63,
+      "val": {
+        "val_loss": 3.595560535788536,
+        "val_ppl": 36.43611801296914,
+        "bigram_ind_loss": 1.5939988169016581,
+        "bigram_ind_count": 43917,
+        "eval_tokens": 262144
+      },
+      "copy_probe": {
+        "512": {
+          "loss": 3.280928313732147,
+          "ppl": 26.600454809211676,
+          "acc": 0.392333984375,
+          "targets_per_sample": 256
+        },
+        "1024": {
+          "loss": 3.4914936423301697,
+          "ppl": 32.834954775966466,
+          "acc": 0.37060546875,
+          "targets_per_sample": 512
+        },
+        "2048": {
+          "loss": 3.5795081853866577,
+          "ppl": 35.85590205330565,
+          "acc": 0.35736083984375,
+          "targets_per_sample": 1024
+        }
+      },
+      "extrapolation": {
+        "1024": {
+          "loss": 3.595560548827052,
+          "ppl": 36.43611848804205,
+          "state_norm": 16.63842832048734,
+          "n_seqs": 256
+        },
+        "2048": {
+          "loss": 3.5712034925818443,
+          "ppl": 35.55936283935752,
+          "state_norm": 16.750775357087452,
+          "n_seqs": 128
+        },
+        "4096": {
+          "loss": 3.559934202581644,
+          "ppl": 35.16088357362767,
+          "state_norm": 16.80200239022573,
+          "n_seqs": 64
+        },
+        "8192": {
+          "loss": 3.554175429046154,
+          "ppl": 34.95898191875254,
+          "state_norm": 16.820939888556797,
+          "n_seqs": 32
+        },
+        "16384": {
+          "loss": 3.550411593168974,
+          "ppl": 34.827649360517405,
+          "state_norm": 16.625826160113014,
+          "n_seqs": 16
+        },
+        "32768": {
+          "loss": 3.549242287874222,
+          "ppl": 34.78694900592382,
+          "state_norm": 16.72843799988429,
+          "n_seqs": 8
+        }
+      },
+      "wikitext103": {
+        "loss": 4.38374724984169,
+        "ppl": 80.13776770203492,
+        "eval_tokens": 131072
+      },
+      "lambada": {
+        "ppl": 1369.8853352511346,
+        "word_nll": 7.222482318422408,
+        "acc": 0.095703125,
+        "n": 512
+      },
+      "zeroshot": {
+        "piqa": {
+          "acc": 0.588683351468988,
+          "acc_norm": 0.5865070729053319,
+          "n": 1838
+        },
+        "hellaswag": {
+          "acc": 0.312,
+          "acc_norm": 0.3,
+          "n": 500
+        },
+        "winogrande": {
+          "acc": 0.5067087608524072,
+          "acc_norm": 0.5067087608524072,
+          "n": 1267
+        },
+        "arc_easy": {
+          "acc": 0.43476430976430974,
+          "acc_norm": 0.38930976430976433,
+          "n": 2376
+        }
+      }
+    },
+    "gdn2_official_seed456": {
+      "status": "done",
+      "manifest_hash": "dacfa9edb7a33f46",
+      "config": {
+        "suite": "gdn2_official_suite1",
+        "model": "gdn2_official",
+        "run_key": "gdn2_official_seed456",
+        "seed": 456,
+        "d_model": 768,
+        "n_heads": 12,
+        "n_layers": 12,
+        "head_dim": 64,
+        "expand_v": 1.0,
+        "allow_neg_eigval": false,
+        "use_short_conv": true,
+        "conv_size": 4,
+        "conv_bias": false,
+        "norm_eps": 1e-05,
+        "beta_guard": true,
+        "seq_len": 1024,
+        "total_tokens": 300023808,
+        "batch_tokens": 65536,
+        "micro_bs": 4,
+        "grad_checkpointing": false,
+        "lr_max": 0.0006,
+        "weight_decay": 0.1,
+        "betas": [
+          0.9,
+          0.95
+        ],
+        "grad_clip": 1.0,
+        "warmup_frac": 0.05,
+        "min_lr_ratio": 0.1,
+        "compile": true,
+        "train_cache_digest": "722adc594121a873",
+        "eval_cache_hash": "722adc594121a873",
+        "nvlabs_commit": "de8476de0fecae08fc16f0bf3154900244c61c73",
+        "gdn2_py_sha256": "5d93765adcb4e9bf755e7d4160a01d4e2ee8438ec55759d17903223dd18b0324",
+        "chunk_gdn2_py_sha256": "da5ea0f1e2f34b24d667dce5445ab9abc5c212e6ec9dc1f31e0873bdca44e37c",
+        "source_hash": "8310bbd643699ce7",
+        "gpu": "NVIDIA GeForce RTX 4070 Ti SUPER",
+        "uuid": "51a4cbf1-1651-3e22-37d3-3f9773de4128",
+        "torch": "2.9.0+cu128",
+        "triton": "3.5.0",
+        "cuda": "12.8",
+        "fla": "0.6.1"
+      },
+      "env": {
+        "device_name": "NVIDIA GeForce RTX 4070 Ti SUPER",
+        "cuda_visible_devices": "0",
+        "cuda_device_order": "PCI_BUS_ID",
+        "total_vram_mb": 15994.9,
+        "torch_version": "2.9.0+cu128",
+        "device_index": 0,
+        "gpu_uuid": "51a4cbf1-1651-3e22-37d3-3f9773de4128",
+        "torch": "2.9.0+cu128",
+        "cuda": "12.8"
+      },
+      "checkpoint": "results/checkpoints_gdn2_official/suite1_gdn2_official_seed456.pt",
+      "checkpoint_sha256": "74adcefa60d22853e92d11867adeb681195a01b66fcfe4168d3d80d0c5d21806",
+      "train": {
+        "model": "gdn2_official",
+        "seed": 456,
+        "d_ff": 1536,
+        "grad_checkpointing": false,
+        "total_params": 126040464,
+        "non_emb_params": 87443088,
+        "steps_run": 4578,
+        "tokens_trained": 300023808,
+        "compiled": true,
+        "final_train_loss": 3.53487,
+        "wall_time_s": 10681.95,
+        "steady_tok_s": 28081.7,
+        "peak_vram_mb": 7043.5,
+        "trajectory": [
+          {
+            "step": 1526,
+            "tokens": 100007936,
+            "val_loss": 4.043343247845769,
+            "val_ppl": 57.01664529056728,
+            "bigram_ind_loss": 2.124444408022831,
+            "lambada_ppl": 9664.889558345489,
+            "lambada_acc": 0.04296875
+          },
+          {
+            "step": 3052,
+            "tokens": 200015872,
+            "val_loss": 3.706924172118306,
+            "val_ppl": 40.72834030496986,
+            "bigram_ind_loss": 1.697838974945814,
+            "lambada_ppl": 2387.5474041107104,
+            "lambada_acc": 0.064453125
+          },
+          {
+            "step": 4578,
+            "tokens": 300023808,
+            "val_loss": 3.5849996116012335,
+            "val_ppl": 36.05334371578229,
+            "bigram_ind_loss": 1.5831887804805265,
+            "lambada_ppl": 1263.4542430622516,
+            "lambada_acc": 0.087890625
+          }
+        ]
+      },
+      "eval_time_s": 41.94,
+      "val": {
+        "val_loss": 3.5849996116012335,
+        "val_ppl": 36.05334371578229,
+        "bigram_ind_loss": 1.5831887804805265,
+        "bigram_ind_count": 43917,
+        "eval_tokens": 262144
+      },
+      "copy_probe": {
+        "512": {
+          "loss": 3.2582242488861084,
+          "ppl": 26.003320694520156,
+          "acc": 0.386962890625,
+          "targets_per_sample": 256
+        },
+        "1024": {
+          "loss": 3.471637547016144,
+          "ppl": 32.18941098328671,
+          "acc": 0.3660888671875,
+          "targets_per_sample": 512
+        },
+        "2048": {
+          "loss": 3.5679021179676056,
+          "ppl": 35.44216163057757,
+          "acc": 0.35528564453125,
+          "targets_per_sample": 1024
+        }
+      },
+      "extrapolation": {
+        "1024": {
+          "loss": 3.5849995892494917,
+          "ppl": 36.05334290992727,
+          "state_norm": 16.20996669928233,
+          "n_seqs": 256
+        },
+        "2048": {
+          "loss": 3.5608014166355133,
+          "ppl": 35.191388811382815,
+          "state_norm": 16.32474087178707,
+          "n_seqs": 128
+        },
+        "4096": {
+          "loss": 3.5492964070290327,
+          "ppl": 34.78883169714685,
+          "state_norm": 16.39510483046373,
+          "n_seqs": 64
+        },
+        "8192": {
+          "loss": 3.543572338297963,
+          "ppl": 34.590266874947474,
+          "state_norm": 16.39422383904457,
+          "n_seqs": 32
+        },
+        "16384": {
+          "loss": 3.5399729181081057,
+          "ppl": 34.46598577411733,
+          "state_norm": 16.227232605218887,
+          "n_seqs": 16
+        },
+        "32768": {
+          "loss": 3.538759782910347,
+          "ppl": 34.42419922514074,
+          "state_norm": 16.276855270067852,
+          "n_seqs": 8
+        }
+      },
+      "wikitext103": {
+        "loss": 4.391235213726759,
+        "ppl": 80.74008867694928,
+        "eval_tokens": 131072
+      },
+      "lambada": {
+        "ppl": 1263.4542430622516,
+        "word_nll": 7.141604711738182,
+        "acc": 0.087890625,
+        "n": 512
+      },
+      "zeroshot": {
+        "piqa": {
+          "acc": 0.5843307943416758,
+          "acc_norm": 0.5875952121871599,
+          "n": 1838
+        },
+        "hellaswag": {
+          "acc": 0.322,
+          "acc_norm": 0.302,
+          "n": 500
+        },
+        "winogrande": {
+          "acc": 0.5114443567482242,
+          "acc_norm": 0.5114443567482242,
+          "n": 1267
+        },
+        "arc_easy": {
+          "acc": 0.42676767676767674,
+          "acc_norm": 0.3779461279461279,
+          "n": 2376
+        }
+      }
+    }
+  },
+  "summary": {
+    "seeds": [
+      42,
+      123,
+      456
+    ],
+    "n_seeds": 3,
+    "val_loss": {
+      "mean": 3.590455840652188,
+      "std": 0.005289230756199503,
+      "n": 3,
+      "seeds": [
+        42,
+        123,
+        456
+      ],
+      "values": [
+        3.595560535788536,
+        3.5908073745667934,
+        3.5849996116012335
+      ]
+    },
+    "val_ppl": {
+      "mean": 36.25093464647306,
+      "std": 0.19168855308456884,
+      "n": 3,
+      "seeds": [
+        42,
+        123,
+        456
+      ],
+      "values": [
+        36.43611801296914,
+        36.26334221066775,
+        36.05334371578229
+      ]
+    },
+    "bigram_ind_loss": {
+      "mean": 1.5858873620264786,
+      "std": 0.007154622290187218,
+      "n": 3,
+      "seeds": [
+        42,
+        123,
+        456
+      ],
+      "values": [
+        1.5939988169016581,
+        1.5804744886972513,
+        1.5831887804805265
+      ]
+    },
+    "copy_512_loss": {
+      "mean": 3.263499637444814,
+      "std": 0.015480485848137654,
+      "n": 3,
+      "seeds": [
+        42,
+        123,
+        456
+      ],
+      "values": [
+        3.280928313732147,
+        3.2513463497161865,
+        3.2582242488861084
+      ]
+    },
+    "copy_1024_loss": {
+      "mean": 3.4803062677383423,
+      "std": 0.01016483365659112,
+      "n": 3,
+      "seeds": [
+        42,
+        123,
+        456
+      ],
+      "values": [
+        3.4914936423301697,
+        3.4777876138687134,
+        3.471637547016144
+      ]
+    },
+    "copy_2048_loss": {
+      "mean": 3.5714721182982125,
+      "std": 0.006973845026095329,
+      "n": 3,
+      "seeds": [
+        42,
+        123,
+        456
+      ],
+      "values": [
+        3.5795081853866577,
+        3.5670060515403748,
+        3.5679021179676056
+      ]
+    },
+    "ppl_32k": {
+      "mean": 34.59596027231287,
+      "std": 0.1821376644433707,
+      "n": 3,
+      "seeds": [
+        42,
+        123,
+        456
+      ],
+      "values": [
+        34.78694900592382,
+        34.576732585874055,
+        34.42419922514074
+      ]
+    },
+    "state_norm_32k": {
+      "mean": 16.646552463372547,
+      "std": 0.3363159270783158,
+      "n": 3,
+      "seeds": [
+        42,
+        123,
+        456
+      ],
+      "values": [
+        16.72843799988429,
+        16.934364120165508,
+        16.276855270067852
+      ]
+    },
+    "wikitext103_ppl": {
+      "mean": 81.5299453324931,
+      "std": 1.9135445796144,
+      "n": 3,
+      "seeds": [
+        42,
+        123,
+        456
+      ],
+      "values": [
+        80.13776770203492,
+        83.7119796184951,
+        80.74008867694928
+      ]
+    },
+    "lambada_ppl": {
+      "mean": 1314.7733129339529,
+      "std": 53.316828603358296,
+      "n": 3,
+      "seeds": [
+        42,
+        123,
+        456
+      ],
+      "values": [
+        1369.8853352511346,
+        1310.9803604884721,
+        1263.4542430622516
+      ]
+    },
+    "lambada_acc": {
+      "mean": 0.09700520833333333,
+      "std": 0.009830513587592123,
+      "n": 3,
+      "seeds": [
+        42,
+        123,
+        456
+      ],
+      "values": [
+        0.095703125,
+        0.107421875,
+        0.087890625
+      ]
+    },
+    "zeroshot_norm_avg": {
+      "mean": 0.44484576749727384,
+      "std": 0.000740971995170379,
+      "n": 3,
+      "seeds": [
+        42,
+        123,
+        456
+      ],
+      "values": [
+        0.44563139951687586,
+        0.4441594787545677,
+        0.444746424220378
+      ]
+    },
+    "zeroshot_raw_avg": {
+      "mean": 0.4609211290807058,
+      "std": 0.00033168035990015254,
+      "n": 3,
+      "seeds": [
+        42,
+        123,
+        456
+      ],
+      "values": [
+        0.46053910552142624,
+        0.461088574756297,
+        0.46113570696439415
+      ]
+    }
+  }
+}

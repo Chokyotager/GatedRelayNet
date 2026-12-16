@@ -1,0 +1,1024 @@
+{
+  "meta": {
+    "suite": 3,
+    "gpu": {
+      "device_name": "NVIDIA GeForce RTX 4070 Ti SUPER",
+      "cuda_visible_devices": "0",
+      "cuda_device_order": "PCI_BUS_ID",
+      "total_vram_mb": 15994.9,
+      "torch_version": "2.15.0+cu132"
+    },
+    "dry_run": false,
+    "cache_hash": "722adc594121a873"
+  },
+  "runs": {
+    "grn": {
+      "status": "done",
+      "manifest_hash": "5334651eb6fa29af",
+      "manifest": {
+        "source_hash": "b66e2632bc1a982a",
+        "cache_hash": "722adc594121a873",
+        "gpu": {
+          "device_name": "NVIDIA GeForce RTX 4070 Ti SUPER",
+          "cuda_visible_devices": "0",
+          "cuda_device_order": "PCI_BUS_ID",
+          "total_vram_mb": 15994.9,
+          "torch_version": "2.15.0+cu132"
+        },
+        "config": {
+          "suite": 3,
+          "mixer": "grn",
+          "d_model": 512,
+          "n_heads": 8,
+          "n_layers": 8,
+          "seq_len": 512,
+          "total_tokens": 100000000,
+          "batch_tokens": 65536,
+          "lr_max": 0.0006,
+          "seed": 42,
+          "dry_run": false,
+          "compile": true
+        }
+      },
+      "train": {
+        "mixer": "grn",
+        "d_model": 512,
+        "n_heads": 8,
+        "n_layers": 8,
+        "d_ff": 1536,
+        "seq_len": 512,
+        "total_params": 55284928,
+        "non_emb_params": 29553344,
+        "batch_tokens": 65536,
+        "micro_bs": 16,
+        "grad_accum": 8,
+        "grad_checkpointing": false,
+        "compiled": true,
+        "lr_max": 0.0006,
+        "seed": 42,
+        "steps_run": 1526,
+        "planned_steps": 1526,
+        "tokens_trained": 100007936,
+        "final_train_loss": 4.202477931976318,
+        "wall_time_s": 2165.68,
+        "avg_tok_s": 46178.5,
+        "steady_tok_s": 46123.5,
+        "peak_vram_mb": 9628.3
+      },
+      "val": {
+        "val_loss": 4.20816402323544,
+        "val_ppl": 67.23298822171257,
+        "bigram_ind_loss": 1.8719733090528128,
+        "bigram_ind_count": 35211,
+        "eval_tokens": 262144
+      },
+      "copy_probe": {
+        "512": {
+          "loss": 3.803138315677643,
+          "ppl": 44.841691283415244,
+          "acc": 0.35009765625,
+          "targets_per_sample": 256
+        },
+        "2048": {
+          "loss": 4.146949589252472,
+          "ppl": 63.24079536886596,
+          "acc": 0.30615234375,
+          "targets_per_sample": 1024
+        }
+      },
+      "extrapolation": {
+        "2048": {
+          "loss": 4.149601547047496,
+          "ppl": 63.40872986828841,
+          "state_norm": 24.459828440099955,
+          "n_seqs": 128
+        },
+        "4096": {
+          "loss": 4.13971902616322,
+          "ppl": 62.785177978291436,
+          "state_norm": 24.53802055120468,
+          "n_seqs": 64
+        },
+        "8192": {
+          "loss": 4.1346595380455256,
+          "ppl": 62.46831936346431,
+          "state_norm": 24.440650179982185,
+          "n_seqs": 32
+        },
+        "16384": {
+          "loss": 4.131718752905726,
+          "ppl": 62.28488331337665,
+          "state_norm": 24.355955339968204,
+          "n_seqs": 16
+        }
+      },
+      "wikitext103": {
+        "loss": 5.208542570471764,
+        "ppl": 182.8274058675487,
+        "eval_tokens": 131072
+      },
+      "lambada": {
+        "ppl": 13461.110570265908,
+        "word_nll": 9.507560108730104,
+        "acc": 0.0234375,
+        "n": 512
+      }
+    },
+    "grn_no_decay": {
+      "status": "done",
+      "manifest_hash": "482f3a70a793ab29",
+      "manifest": {
+        "source_hash": "b66e2632bc1a982a",
+        "cache_hash": "722adc594121a873",
+        "gpu": {
+          "device_name": "NVIDIA GeForce RTX 4070 Ti SUPER",
+          "cuda_visible_devices": "0",
+          "cuda_device_order": "PCI_BUS_ID",
+          "total_vram_mb": 15994.9,
+          "torch_version": "2.15.0+cu132"
+        },
+        "config": {
+          "suite": 3,
+          "mixer": "grn_no_decay",
+          "d_model": 512,
+          "n_heads": 8,
+          "n_layers": 8,
+          "seq_len": 512,
+          "total_tokens": 100000000,
+          "batch_tokens": 65536,
+          "lr_max": 0.0006,
+          "seed": 42,
+          "dry_run": false,
+          "compile": true
+        }
+      },
+      "train": {
+        "mixer": "grn_no_decay",
+        "d_model": 512,
+        "n_heads": 8,
+        "n_layers": 8,
+        "d_ff": 1536,
+        "seq_len": 512,
+        "total_params": 55252096,
+        "non_emb_params": 29520512,
+        "batch_tokens": 65536,
+        "micro_bs": 16,
+        "grad_accum": 8,
+        "grad_checkpointing": false,
+        "compiled": true,
+        "lr_max": 0.0006,
+        "seed": 42,
+        "steps_run": 1526,
+        "planned_steps": 1526,
+        "tokens_trained": 100007936,
+        "final_train_loss": 4.223527193069458,
+        "wall_time_s": 2235.06,
+        "avg_tok_s": 44745.1,
+        "steady_tok_s": 44689.7,
+        "peak_vram_mb": 9258.5
+      },
+      "val": {
+        "val_loss": 4.22890973649919,
+        "val_ppl": 68.64235311010297,
+        "bigram_ind_loss": 1.8922798473302578,
+        "bigram_ind_count": 35211,
+        "eval_tokens": 262144
+      },
+      "copy_probe": {
+        "512": {
+          "loss": 3.6374900937080383,
+          "ppl": 37.996349666642104,
+          "acc": 0.372314453125,
+          "targets_per_sample": 256
+        },
+        "2048": {
+          "loss": 4.032187134027481,
+          "ppl": 56.38409606227886,
+          "acc": 0.31787109375,
+          "targets_per_sample": 1024
+        }
+      },
+      "extrapolation": {
+        "2048": {
+          "loss": 4.184381730854511,
+          "ppl": 65.65289720536612,
+          "state_norm": 60.47756454348564,
+          "n_seqs": 128
+        },
+        "4096": {
+          "loss": 4.187631733715534,
+          "ppl": 65.8666164150217,
+          "state_norm": 75.01591676473618,
+          "n_seqs": 64
+        },
+        "8192": {
+          "loss": 4.199861608445644,
+          "ppl": 66.67710285448437,
+          "state_norm": 90.73093897104263,
+          "n_seqs": 32
+        },
+        "16384": {
+          "loss": 4.215230789035559,
+          "ppl": 67.70979074514165,
+          "state_norm": 105.08731561899185,
+          "n_seqs": 16
+        }
+      },
+      "wikitext103": {
+        "loss": 5.185373514890671,
+        "ppl": 178.6401620906439,
+        "eval_tokens": 131072
+      },
+      "lambada": {
+        "ppl": 16260.540314875487,
+        "word_nll": 9.696496612246847,
+        "acc": 0.015625,
+        "n": 512
+      }
+    },
+    "grn_dual_readout": {
+      "status": "done",
+      "manifest_hash": "fb89bef775995be0",
+      "manifest": {
+        "source_hash": "b66e2632bc1a982a",
+        "cache_hash": "722adc594121a873",
+        "gpu": {
+          "device_name": "NVIDIA GeForce RTX 4070 Ti SUPER",
+          "cuda_visible_devices": "0",
+          "cuda_device_order": "PCI_BUS_ID",
+          "total_vram_mb": 15994.9,
+          "torch_version": "2.15.0+cu132"
+        },
+        "config": {
+          "suite": 3,
+          "mixer": "grn_dual_readout",
+          "d_model": 512,
+          "n_heads": 8,
+          "n_layers": 8,
+          "seq_len": 512,
+          "total_tokens": 100000000,
+          "batch_tokens": 65536,
+          "lr_max": 0.0006,
+          "seed": 42,
+          "dry_run": false,
+          "compile": true
+        }
+      },
+      "train": {
+        "mixer": "grn_dual_readout",
+        "d_model": 512,
+        "n_heads": 8,
+        "n_layers": 8,
+        "d_ff": 1488,
+        "seq_len": 512,
+        "total_params": 55223488,
+        "non_emb_params": 29491904,
+        "batch_tokens": 65536,
+        "micro_bs": 16,
+        "grad_accum": 8,
+        "grad_checkpointing": false,
+        "compiled": true,
+        "lr_max": 0.0006,
+        "seed": 42,
+        "steps_run": 1526,
+        "planned_steps": 1526,
+        "tokens_trained": 100007936,
+        "final_train_loss": 4.199395537376404,
+        "wall_time_s": 2496.98,
+        "avg_tok_s": 40051.6,
+        "steady_tok_s": 40001.0,
+        "peak_vram_mb": 10117.5
+      },
+      "val": {
+        "val_loss": 4.206939697265625,
+        "val_ppl": 67.15072349789939,
+        "bigram_ind_loss": 1.8342070191542539,
+        "bigram_ind_count": 35211,
+        "eval_tokens": 262144
+      },
+      "copy_probe": {
+        "512": {
+          "loss": 3.748039662837982,
+          "ppl": 42.437807992083044,
+          "acc": 0.355224609375,
+          "targets_per_sample": 256
+        },
+        "2048": {
+          "loss": 4.098375231027603,
+          "ppl": 60.24232817255531,
+          "acc": 0.30999755859375,
+          "targets_per_sample": 1024
+        }
+      },
+      "extrapolation": {
+        "2048": {
+          "loss": 4.148035136982799,
+          "ppl": 63.3094835461449,
+          "state_norm": 23.444432973861694,
+          "n_seqs": 128
+        },
+        "4096": {
+          "loss": 4.1382539458572865,
+          "ppl": 62.69326000058186,
+          "state_norm": 23.69840368628502,
+          "n_seqs": 64
+        },
+        "8192": {
+          "loss": 4.13365407474339,
+          "ppl": 62.405541326593216,
+          "state_norm": 23.66723871231079,
+          "n_seqs": 32
+        },
+        "16384": {
+          "loss": 4.130686357617378,
+          "ppl": 62.22061387474983,
+          "state_norm": 23.64889058470726,
+          "n_seqs": 16
+        }
+      },
+      "wikitext103": {
+        "loss": 5.171240873634815,
+        "ppl": 176.1332610578723,
+        "eval_tokens": 131072
+      },
+      "lambada": {
+        "ppl": 13682.29665496411,
+        "word_nll": 9.52385806122038,
+        "acc": 0.0234375,
+        "n": 512
+      }
+    },
+    "grn_c_gate": {
+      "status": "done",
+      "manifest_hash": "b4e71036bc248605",
+      "manifest": {
+        "source_hash": "b66e2632bc1a982a",
+        "cache_hash": "722adc594121a873",
+        "gpu": {
+          "device_name": "NVIDIA GeForce RTX 4070 Ti SUPER",
+          "cuda_visible_devices": "0",
+          "cuda_device_order": "PCI_BUS_ID",
+          "total_vram_mb": 15994.9,
+          "torch_version": "2.15.0+cu132"
+        },
+        "config": {
+          "suite": 3,
+          "mixer": "grn_c_gate",
+          "d_model": 512,
+          "n_heads": 8,
+          "n_layers": 8,
+          "seq_len": 512,
+          "total_tokens": 100000000,
+          "batch_tokens": 65536,
+          "lr_max": 0.0006,
+          "seed": 42,
+          "dry_run": false,
+          "compile": true
+        }
+      },
+      "train": {
+        "mixer": "grn_c_gate",
+        "d_model": 512,
+        "n_heads": 8,
+        "n_layers": 8,
+        "d_ff": 1712,
+        "seq_len": 512,
+        "total_params": 55252096,
+        "non_emb_params": 29520512,
+        "batch_tokens": 65536,
+        "micro_bs": 16,
+        "grad_accum": 8,
+        "grad_checkpointing": false,
+        "compiled": true,
+        "lr_max": 0.0006,
+        "seed": 42,
+        "steps_run": 1526,
+        "planned_steps": 1526,
+        "tokens_trained": 100007936,
+        "final_train_loss": 4.205989122390747,
+        "wall_time_s": 2342.51,
+        "avg_tok_s": 42692.6,
+        "steady_tok_s": 42636.0,
+        "peak_vram_mb": 9423.2
+      },
+      "val": {
+        "val_loss": 4.212321231141686,
+        "val_ppl": 67.51307151076496,
+        "bigram_ind_loss": 1.8929657518046064,
+        "bigram_ind_count": 35211,
+        "eval_tokens": 262144
+      },
+      "copy_probe": {
+        "512": {
+          "loss": 3.7888474464416504,
+          "ppl": 44.20542178772779,
+          "acc": 0.347412109375,
+          "targets_per_sample": 256
+        },
+        "2048": {
+          "loss": 4.12169274687767,
+          "ppl": 61.66353472502867,
+          "acc": 0.3104248046875,
+          "targets_per_sample": 1024
+        }
+      },
+      "extrapolation": {
+        "2048": {
+          "loss": 4.154955456033349,
+          "ppl": 63.749124845676434,
+          "state_norm": 24.135493017733097,
+          "n_seqs": 128
+        },
+        "4096": {
+          "loss": 4.145673653110862,
+          "ppl": 63.160155608962924,
+          "state_norm": 24.397299326956272,
+          "n_seqs": 64
+        },
+        "8192": {
+          "loss": 4.141028311103582,
+          "ppl": 62.867435503815386,
+          "state_norm": 24.390287563204765,
+          "n_seqs": 32
+        },
+        "16384": {
+          "loss": 4.138007648289204,
+          "ppl": 62.67782070451712,
+          "state_norm": 24.397067338228226,
+          "n_seqs": 16
+        }
+      },
+      "wikitext103": {
+        "loss": 5.180941201746464,
+        "ppl": 177.85012509119713,
+        "eval_tokens": 131072
+      },
+      "lambada": {
+        "ppl": 15962.64420320781,
+        "word_nll": 9.678006534173619,
+        "acc": 0.01953125,
+        "n": 512
+      }
+    },
+    "grn_unfact_qv_gate": {
+      "status": "done",
+      "manifest_hash": "72251f1c19b45d2f",
+      "manifest": {
+        "source_hash": "b66e2632bc1a982a",
+        "cache_hash": "722adc594121a873",
+        "gpu": {
+          "device_name": "NVIDIA GeForce RTX 4070 Ti SUPER",
+          "cuda_visible_devices": "0",
+          "cuda_device_order": "PCI_BUS_ID",
+          "total_vram_mb": 15994.9,
+          "torch_version": "2.15.0+cu132"
+        },
+        "config": {
+          "suite": 3,
+          "mixer": "grn_unfact_qv_gate",
+          "d_model": 512,
+          "n_heads": 8,
+          "n_layers": 8,
+          "seq_len": 512,
+          "total_tokens": 100000000,
+          "batch_tokens": 65536,
+          "lr_max": 0.0006,
+          "seed": 42,
+          "dry_run": false,
+          "compile": true
+        }
+      },
+      "train": {
+        "mixer": "grn_unfact_qv_gate",
+        "d_model": 512,
+        "n_heads": 8,
+        "n_layers": 8,
+        "d_ff": 1536,
+        "seq_len": 512,
+        "total_params": 55219328,
+        "non_emb_params": 29487744,
+        "batch_tokens": 65536,
+        "micro_bs": 16,
+        "grad_accum": 8,
+        "grad_checkpointing": false,
+        "compiled": true,
+        "lr_max": 0.0006,
+        "seed": 42,
+        "steps_run": 1526,
+        "planned_steps": 1526,
+        "tokens_trained": 100007936,
+        "final_train_loss": 4.202756226062775,
+        "wall_time_s": 2440.32,
+        "avg_tok_s": 40981.4,
+        "steady_tok_s": 40925.7,
+        "peak_vram_mb": 9621.4
+      },
+      "val": {
+        "val_loss": 4.209607450291514,
+        "val_ppl": 67.33010420903274,
+        "bigram_ind_loss": 1.8660943066331366,
+        "bigram_ind_count": 35211,
+        "eval_tokens": 262144
+      },
+      "copy_probe": {
+        "512": {
+          "loss": 3.772927463054657,
+          "ppl": 43.507244438934016,
+          "acc": 0.349365234375,
+          "targets_per_sample": 256
+        },
+        "2048": {
+          "loss": 4.11595693230629,
+          "ppl": 61.31085653928125,
+          "acc": 0.3104248046875,
+          "targets_per_sample": 1024
+        }
+      },
+      "extrapolation": {
+        "2048": {
+          "loss": 4.151476487517357,
+          "ppl": 63.527728985330356,
+          "state_norm": 25.039992332458496,
+          "n_seqs": 128
+        },
+        "4096": {
+          "loss": 4.141650076955557,
+          "ppl": 62.90653648298,
+          "state_norm": 25.239786699414253,
+          "n_seqs": 64
+        },
+        "8192": {
+          "loss": 4.136703008785844,
+          "ppl": 62.59610206191715,
+          "state_norm": 25.247379034757614,
+          "n_seqs": 32
+        },
+        "16384": {
+          "loss": 4.133716631680727,
+          "ppl": 62.409445348242,
+          "state_norm": 25.196099758148193,
+          "n_seqs": 16
+        }
+      },
+      "wikitext103": {
+        "loss": 5.172465734183788,
+        "ppl": 176.34913191956616,
+        "eval_tokens": 131072
+      },
+      "lambada": {
+        "ppl": 14158.124976477586,
+        "word_nll": 9.558043941564392,
+        "acc": 0.021484375,
+        "n": 512
+      }
+    },
+    "grn_no_conv": {
+      "status": "done",
+      "manifest_hash": "8d98b25f2e8e59f9",
+      "manifest": {
+        "source_hash": "b66e2632bc1a982a",
+        "cache_hash": "722adc594121a873",
+        "gpu": {
+          "device_name": "NVIDIA GeForce RTX 4070 Ti SUPER",
+          "cuda_visible_devices": "0",
+          "cuda_device_order": "PCI_BUS_ID",
+          "total_vram_mb": 15994.9,
+          "torch_version": "2.15.0+cu132"
+        },
+        "config": {
+          "suite": 3,
+          "mixer": "grn_no_conv",
+          "d_model": 512,
+          "n_heads": 8,
+          "n_layers": 8,
+          "seq_len": 512,
+          "total_tokens": 100000000,
+          "batch_tokens": 65536,
+          "lr_max": 0.0006,
+          "seed": 42,
+          "dry_run": false,
+          "compile": true
+        }
+      },
+      "train": {
+        "mixer": "grn_no_conv",
+        "d_model": 512,
+        "n_heads": 8,
+        "n_layers": 8,
+        "d_ff": 1536,
+        "seq_len": 512,
+        "total_params": 55268544,
+        "non_emb_params": 29536960,
+        "batch_tokens": 65536,
+        "micro_bs": 16,
+        "grad_accum": 8,
+        "grad_checkpointing": false,
+        "compiled": true,
+        "lr_max": 0.0006,
+        "seed": 42,
+        "steps_run": 1526,
+        "planned_steps": 1526,
+        "tokens_trained": 100007936,
+        "final_train_loss": 4.202526867389679,
+        "wall_time_s": 2378.4,
+        "avg_tok_s": 42048.4,
+        "steady_tok_s": 41991.4,
+        "peak_vram_mb": 9496.6
+      },
+      "val": {
+        "val_loss": 4.208908282220364,
+        "val_ppl": 67.283045602797,
+        "bigram_ind_loss": 1.8802648607526877,
+        "bigram_ind_count": 35211,
+        "eval_tokens": 262144
+      },
+      "copy_probe": {
+        "512": {
+          "loss": 3.806547224521637,
+          "ppl": 44.99481336273453,
+          "acc": 0.343017578125,
+          "targets_per_sample": 256
+        },
+        "2048": {
+          "loss": 4.1434482634067535,
+          "ppl": 63.01975592890456,
+          "acc": 0.3056640625,
+          "targets_per_sample": 1024
+        }
+      },
+      "extrapolation": {
+        "2048": {
+          "loss": 4.149962669238448,
+          "ppl": 63.431632302783726,
+          "state_norm": 24.613862693309784,
+          "n_seqs": 128
+        },
+        "4096": {
+          "loss": 4.139886397868395,
+          "ppl": 62.79568732004804,
+          "state_norm": 24.63995587825775,
+          "n_seqs": 64
+        },
+        "8192": {
+          "loss": 4.134860971942544,
+          "ppl": 62.48090386790422,
+          "state_norm": 24.57867856323719,
+          "n_seqs": 32
+        },
+        "16384": {
+          "loss": 4.131897637620568,
+          "ppl": 62.296026123576624,
+          "state_norm": 24.538269639015198,
+          "n_seqs": 16
+        }
+      },
+      "wikitext103": {
+        "loss": 5.2079963609576225,
+        "ppl": 182.72757106685918,
+        "eval_tokens": 131072
+      },
+      "lambada": {
+        "ppl": 14069.12296165927,
+        "word_nll": 9.55173781423946,
+        "acc": 0.025390625,
+        "n": 512
+      }
+    },
+    "falcon1_no_conv": {
+      "status": "done",
+      "manifest_hash": "5d4dbb0deeb54465",
+      "manifest": {
+        "source_hash": "b66e2632bc1a982a",
+        "cache_hash": "722adc594121a873",
+        "gpu": {
+          "device_name": "NVIDIA GeForce RTX 4070 Ti SUPER",
+          "cuda_visible_devices": "0",
+          "cuda_device_order": "PCI_BUS_ID",
+          "total_vram_mb": 15994.9,
+          "torch_version": "2.15.0+cu132"
+        },
+        "config": {
+          "suite": 3,
+          "mixer": "falcon1_no_conv",
+          "d_model": 512,
+          "n_heads": 8,
+          "n_layers": 8,
+          "seq_len": 512,
+          "total_tokens": 100000000,
+          "batch_tokens": 65536,
+          "lr_max": 0.0006,
+          "seed": 42,
+          "dry_run": false,
+          "compile": true
+        }
+      },
+      "train": {
+        "mixer": "falcon1_no_conv",
+        "d_model": 512,
+        "n_heads": 8,
+        "n_layers": 8,
+        "d_ff": 1552,
+        "seq_len": 512,
+        "total_params": 55366784,
+        "non_emb_params": 29635200,
+        "batch_tokens": 65536,
+        "micro_bs": 16,
+        "grad_accum": 8,
+        "grad_checkpointing": false,
+        "compiled": true,
+        "lr_max": 0.0006,
+        "seed": 42,
+        "steps_run": 1526,
+        "planned_steps": 1526,
+        "tokens_trained": 100007936,
+        "final_train_loss": 4.265303909778595,
+        "wall_time_s": 2327.57,
+        "avg_tok_s": 42966.7,
+        "steady_tok_s": 42911.2,
+        "peak_vram_mb": 9400.1
+      },
+      "val": {
+        "val_loss": 4.269994918256998,
+        "val_ppl": 71.52127216557142,
+        "bigram_ind_loss": 2.0688473286352056,
+        "bigram_ind_count": 35211,
+        "eval_tokens": 262144
+      },
+      "copy_probe": {
+        "512": {
+          "loss": 3.9143219590187073,
+          "ppl": 50.115079910529914,
+          "acc": 0.33984375,
+          "targets_per_sample": 256
+        },
+        "2048": {
+          "loss": 4.201094567775726,
+          "ppl": 66.7593637122767,
+          "acc": 0.30340576171875,
+          "targets_per_sample": 1024
+        }
+      },
+      "extrapolation": {
+        "2048": {
+          "loss": 4.218271046876907,
+          "ppl": 67.91595921123435,
+          "state_norm": 2.7779584797099233,
+          "n_seqs": 128
+        },
+        "4096": {
+          "loss": 4.2093476485461,
+          "ppl": 67.31261400253175,
+          "state_norm": 2.782381761819124,
+          "n_seqs": 64
+        },
+        "8192": {
+          "loss": 4.205058548599482,
+          "ppl": 67.02452174330797,
+          "state_norm": 2.77115230076015,
+          "n_seqs": 32
+        },
+        "16384": {
+          "loss": 4.202524904161692,
+          "ppl": 66.85492038209783,
+          "state_norm": 2.7576823569834232,
+          "n_seqs": 16
+        }
+      },
+      "wikitext103": {
+        "loss": 5.323816381394863,
+        "ppl": 205.165379134665,
+        "eval_tokens": 131072
+      },
+      "lambada": {
+        "ppl": 18673.87476399665,
+        "word_nll": 9.834880754584447,
+        "acc": 0.015625,
+        "n": 512
+      }
+    },
+    "falcon1_key_read": {
+      "status": "done",
+      "manifest_hash": "c1e510ef1237bdcb",
+      "manifest": {
+        "source_hash": "b66e2632bc1a982a",
+        "cache_hash": "722adc594121a873",
+        "gpu": {
+          "device_name": "NVIDIA GeForce RTX 4070 Ti SUPER",
+          "cuda_visible_devices": "0",
+          "cuda_device_order": "PCI_BUS_ID",
+          "total_vram_mb": 15994.9,
+          "torch_version": "2.15.0+cu132"
+        },
+        "config": {
+          "suite": 3,
+          "mixer": "falcon1_key_read",
+          "d_model": 512,
+          "n_heads": 8,
+          "n_layers": 8,
+          "seq_len": 512,
+          "total_tokens": 100000000,
+          "batch_tokens": 65536,
+          "lr_max": 0.0006,
+          "seed": 42,
+          "dry_run": false,
+          "compile": true
+        }
+      },
+      "train": {
+        "mixer": "falcon1_key_read",
+        "d_model": 512,
+        "n_heads": 8,
+        "n_layers": 8,
+        "d_ff": 1712,
+        "seq_len": 512,
+        "total_params": 55252096,
+        "non_emb_params": 29520512,
+        "batch_tokens": 65536,
+        "micro_bs": 16,
+        "grad_accum": 8,
+        "grad_checkpointing": false,
+        "compiled": true,
+        "lr_max": 0.0006,
+        "seed": 42,
+        "steps_run": 1526,
+        "planned_steps": 1526,
+        "tokens_trained": 100007936,
+        "final_train_loss": 4.210089445114136,
+        "wall_time_s": 2377.68,
+        "avg_tok_s": 42061.2,
+        "steady_tok_s": 42006.4,
+        "peak_vram_mb": 9423.0
+      },
+      "val": {
+        "val_loss": 4.219291603192687,
+        "val_ppl": 67.98530665281538,
+        "bigram_ind_loss": 1.8870119730414834,
+        "bigram_ind_count": 35211,
+        "eval_tokens": 262144
+      },
+      "copy_probe": {
+        "512": {
+          "loss": 3.7716785073280334,
+          "ppl": 43.452939735986384,
+          "acc": 0.35498046875,
+          "targets_per_sample": 256
+        },
+        "2048": {
+          "loss": 4.123415678739548,
+          "ppl": 61.769868370230824,
+          "acc": 0.31060791015625,
+          "targets_per_sample": 1024
+        }
+      },
+      "extrapolation": {
+        "2048": {
+          "loss": 4.163323199376464,
+          "ppl": 64.2847992279891,
+          "state_norm": 3.498024746775627,
+          "n_seqs": 128
+        },
+        "4096": {
+          "loss": 4.154019808396697,
+          "ppl": 63.68950602313053,
+          "state_norm": 3.5292138596996665,
+          "n_seqs": 64
+        },
+        "8192": {
+          "loss": 4.14954586327076,
+          "ppl": 63.405199129034656,
+          "state_norm": 3.5185427740216255,
+          "n_seqs": 32
+        },
+        "16384": {
+          "loss": 4.1469637379050255,
+          "ppl": 63.24169014723679,
+          "state_norm": 3.5079386066645384,
+          "n_seqs": 16
+        }
+      },
+      "wikitext103": {
+        "loss": 5.204062066972256,
+        "ppl": 182.01007942006981,
+        "eval_tokens": 131072
+      },
+      "lambada": {
+        "ppl": 14781.719334381301,
+        "word_nll": 9.601146516179142,
+        "acc": 0.025390625,
+        "n": 512
+      }
+    },
+    "falcon1": {
+      "status": "done",
+      "manifest_hash": "47b175ecab0a20d8",
+      "manifest": {
+        "source_hash": "b66e2632bc1a982a",
+        "cache_hash": "722adc594121a873",
+        "gpu": {
+          "device_name": "NVIDIA GeForce RTX 4070 Ti SUPER",
+          "cuda_visible_devices": "0",
+          "cuda_device_order": "PCI_BUS_ID",
+          "total_vram_mb": 15994.9,
+          "torch_version": "2.15.0+cu132"
+        },
+        "config": {
+          "suite": 3,
+          "mixer": "falcon1",
+          "d_model": 512,
+          "n_heads": 8,
+          "n_layers": 8,
+          "seq_len": 512,
+          "total_tokens": 100000000,
+          "batch_tokens": 65536,
+          "lr_max": 0.0006,
+          "seed": 42,
+          "dry_run": false,
+          "compile": true
+        }
+      },
+      "train": {
+        "mixer": "falcon1",
+        "d_model": 512,
+        "n_heads": 8,
+        "n_layers": 8,
+        "d_ff": 1552,
+        "seq_len": 512,
+        "total_params": 55383168,
+        "non_emb_params": 29651584,
+        "batch_tokens": 65536,
+        "micro_bs": 16,
+        "grad_accum": 8,
+        "grad_checkpointing": false,
+        "compiled": true,
+        "lr_max": 0.0006,
+        "seed": 42,
+        "steps_run": 1526,
+        "planned_steps": 1526,
+        "tokens_trained": 100007936,
+        "final_train_loss": 4.266564249992371,
+        "wall_time_s": 3874.97,
+        "avg_tok_s": 25808.7,
+        "steady_tok_s": 25797.7,
+        "peak_vram_mb": 12215.4
+      },
+      "val": {
+        "val_loss": 4.270299853757024,
+        "val_ppl": 71.54308486602605,
+        "bigram_ind_loss": 2.076878502843516,
+        "bigram_ind_count": 35211,
+        "eval_tokens": 262144
+      },
+      "copy_probe": {
+        "512": {
+          "loss": 3.93886536359787,
+          "ppl": 51.36029296937777,
+          "acc": 0.335693359375,
+          "targets_per_sample": 256
+        },
+        "2048": {
+          "loss": 4.20631742477417,
+          "ppl": 67.10895044834311,
+          "acc": 0.30218505859375,
+          "targets_per_sample": 1024
+        }
+      },
+      "extrapolation": {
+        "2048": {
+          "loss": 4.219012191519141,
+          "ppl": 67.9663134180963,
+          "state_norm": 2.9110426073893905,
+          "n_seqs": 128
+        },
+        "4096": {
+          "loss": 4.210331931710243,
+          "ppl": 67.37890129260907,
+          "state_norm": 2.9125018808990717,
+          "n_seqs": 64
+        },
+        "8192": {
+          "loss": 4.206183983013034,
+          "ppl": 67.09999590927531,
+          "state_norm": 2.901914505288005,
+          "n_seqs": 32
+        },
+        "16384": {
+          "loss": 4.203901601955295,
+          "ppl": 66.94702278752175,
+          "state_norm": 2.8883675020188093,
+          "n_seqs": 16
+        }
+      },
+      "wikitext103": {
+        "loss": 5.3210554048419,
+        "ppl": 204.59970360118157,
+        "eval_tokens": 131072
+      },
+      "lambada": {
+        "ppl": 18534.716201455412,
+        "word_nll": 9.827400803973433,
+        "acc": 0.009765625,
+        "n": 512
+      }
+    }
+  }
+}
