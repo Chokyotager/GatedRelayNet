@@ -1,8 +1,8 @@
 # Gated Relay Networks (GRN)
 
-**Gated Relay Networks (GRN)** is a linear-complexity sequence mixer that unifies **Lag-1 associative relay** ($k_{t-1} \mapsto v_t$) and **Lag-0 content-addressed semantic memory** ($k_t \mapsto v_t$) inside a single vectorised scalar-key WY chunkwise recurrence with exact $O(1)$ recurrent decoding.
+[[Overview]](https://hilbertlam.com/research/grn/) [[Paper]](paper/GatedRelayNetworks.pdf) [[Zenodo]](https://doi.org/10.5281/zenodo.25278460) [[GitHub]](https://github.com/Chokyotager/GatedRelayNet)
 
-Paper: [`paper/GatedRelayNetworks.pdf`](paper/GatedRelayNetworks.pdf) · DOI: [`10.5281/zenodo.25278460`](https://doi.org/10.5281/zenodo.25278460) (*Gated Relay Networks: dual-lag delta rules for linear-time sequence modelling*, Hilbert Yuen In Lam, 2026).
+**Gated Relay Networks (GRN)** is a linear-complexity sequence mixer that unifies **Lag-1 associative relay** ($k_{t-1} \mapsto v_t$) and **Lag-0 content-addressed semantic memory** ($k_t \mapsto v_t$) inside a single vectorised scalar-key WY chunkwise recurrence with exact $O(1)$ recurrent decoding.
 
 ![Gated Relay Networks Architecture](figures/fig1_architecture.png)
 
